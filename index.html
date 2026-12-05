@@ -2,13 +2,14 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f1">
 <title>Luyện nghe YouTube</title>
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e4e2dc;--acc:#2f5bd3;--acc-soft:#e8eefc;--ok:#1e8a4c;--ok-soft:#e3f4ea;--bad:#c23b3b;--bad-soft:#fbe7e7;--mark:#fff1b8}
 @media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e21;--ink:#ececef;--mute:#9a9aa2;--line:#2e2e33;--acc:#7c9cff;--acc-soft:#22294a;--ok:#4fc483;--ok-soft:#173226;--bad:#f07b7b;--bad-soft:#3a1d1d;--mark:#4a3f12}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{overflow-anchor:none;margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:16px}
 header{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 header h1{font-size:20px;margin:0;flex:1}
@@ -69,6 +70,8 @@ details.sum .sbody{padding:0 16px 16px}
 .tr .ts{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;flex:none;padding-top:3px}
 .tr .vi{color:var(--mute);font-size:14px}
 .tr.novi .vi{display:none}
+.tr{max-height:42vh;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;border-radius:8px}
+.trcard .row{flex-wrap:nowrap}.trcard .row b{font-size:16px}.trcard .row button{white-space:nowrap}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .lvbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 .lvbar button{padding:7px 14px;font-size:14px}
@@ -78,7 +81,44 @@ details.sum .sbody{padding:0 16px 16px}
 .badge{display:inline-block;min-width:22px;text-align:center;font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:1px;color:#fff}
 .badge.A{background:#1e8a4c}.badge.B{background:#c27a12}.badge.C{background:#c23b3b}
 .spacer{flex:1}
-@media (max-width:560px){.vrow img{width:110px}.wrap{padding:12px}}
+button,a,.ln,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.mbar{display:none}
+/* ---------- Điện thoại ---------- */
+@media (max-width:700px){
+  .wrap{padding:12px 12px calc(84px + env(safe-area-inset-bottom))}
+  header{position:sticky;top:0;z-index:6;background:var(--bg);margin:-12px -12px 10px;padding:8px 12px}
+  header h1{font-size:16px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .back{min-width:44px;min-height:44px;font-size:20px;padding:0}
+  body.invideo header{position:static}
+  .player{position:sticky;top:0;z-index:5;border-radius:0;margin:0 -12px;box-shadow:0 6px 12px -8px rgba(0,0,0,.35)}
+  .player.mini{aspect-ratio:auto;height:56px}
+  .player.mini .cover{font-size:14px;padding:0 14px}
+  .controls{display:none}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(0,0,0,.08)}
+  .mbar button{flex:1 1 0;min-width:0;min-height:52px;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:19px;line-height:1}
+  .mbar button small{font-size:11px;color:var(--mute);line-height:1.1;white-space:nowrap}
+  .mbar button.pri{flex:1.8 1 0}
+  .mbar button.pri small{color:#fff;opacity:.9}
+  .tabs{margin:10px -12px 10px;padding:0 12px 4px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{min-height:44px;padding:0 14px;font-size:15px}
+  .card{padding:14px;border-radius:12px}
+  .opt{min-height:50px;padding:12px 14px;font-size:16px;border-radius:12px;margin:8px 0}
+  .q p{font-size:17px}
+  .row button{min-height:48px;padding:0 18px}
+  .card > div > button, .trcard .row button{min-height:44px}
+  .row .pri{flex:1 1 auto}
+  .exp .cl{display:inline-block;padding:6px 10px;margin:2px 2px 0 0;border-radius:8px;background:var(--acc-soft);text-decoration:none;font-weight:600}
+  .sum ol li a{display:inline-block;padding:4px 8px;border-radius:8px;background:var(--acc-soft);text-decoration:none;font-weight:600}
+  details.sum>summary{min-height:52px;align-items:center}
+  details.sum>summary .small{display:none}
+  .tr .ln{padding:10px 8px}
+  .lvbar{flex-wrap:nowrap;overflow-x:auto;margin:0 -12px 6px;padding:0 12px 4px;scrollbar-width:none}
+  .lvbar::-webkit-scrollbar{display:none}
+  .lvbar button{flex:none;min-height:44px}
+  .vrow{gap:12px;padding:12px}
+  .vrow img{width:112px}
+}
 </style>
 </head>
 <body>
@@ -92,6 +132,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const fmt = t => { t = Math.max(0, Math.floor(t)); return Math.floor(t/60) + ':' + String(t%60).padStart(2,'0'); };
 let DATA, player, ytReady = false, stopAt = null, ticker = null;
 let state = { video: null, seg: 0, answers: {}, submitted: false, showTr: false, showVi: true, cover: false, rate: 1 };
+try { state.cover = localStorage.getItem('ytl-cover') === '1'; state.showTr = localStorage.getItem('ytl-tr') !== '0'; state.showVi = localStorage.getItem('ytl-vi') !== '0'; } catch(e){ state.showTr = true; }
 
 const store = {
   get(){ try { return JSON.parse(localStorage.getItem('ytl-progress') || '{}'); } catch(e){ return {}; } },
@@ -119,6 +160,7 @@ function mountPlayer(){
         if (pendingPlay) { const p = pendingPlay; pendingPlay = null; playRange(p[0], p[1]); }
       },
       onStateChange: e => {
+        playing = e.data === YT.PlayerState.PLAYING || e.data === YT.PlayerState.BUFFERING; updateCtl();
         // Phát bằng bất kỳ cách nào (kể cả nút play của YouTube): nếu đang ở trong đoạn hiện tại thì tự dừng ở cuối đoạn
         if (e.data === YT.PlayerState.PLAYING) {
           if (stopAt == null && state.video) {
@@ -150,7 +192,9 @@ function playRange(from, to){
 function markNow(t){
   document.querySelectorAll('.tr .ln').forEach(el => {
     const a = +el.dataset.t, b = +el.dataset.e;
-    el.classList.toggle('now', t >= a && t < b);
+    const on = t >= a && t < b;
+    if (on && !el.classList.contains('now')) { const box = el.parentElement; box.scrollTop = el.offsetTop - box.offsetTop - 8; }
+    el.classList.toggle('now', on);
   });
 }
 
@@ -189,7 +233,7 @@ async function route(){
   state.video = null; player = null; renderLibrary();
 }
 function renderLibrary(){
-  $('#back').hidden = true; $('#h1').textContent = 'Luyện nghe YouTube';
+  $('#back').hidden = true; $('#h1').textContent = 'Luyện nghe YouTube'; document.body.classList.remove('invideo');
   const p = store.get();
   const LV = { A: 'Cơ bản', B: 'Trung cấp', C: 'Nâng cao' };
   const cnt = l => DATA.videos.filter(v => !l || v.level === l).length;
@@ -224,37 +268,68 @@ window.setLevel = l => { try { localStorage.setItem('ytl-level', l); } catch(e){
 function openVideo(v, segIdx){
   const same = state.video && state.video.id === v.id;
   state.video = v; state.seg = Math.min(segIdx, v.segments.length - 1);
-  state.answers = {}; state.submitted = false; state.showTr = false; state.showSum = false;
-  $('#back').hidden = false; $('#h1').textContent = v.title;
+  state.answers = {}; state.submitted = false; state.showSum = false;
+  $('#back').hidden = false; $('#h1').textContent = v.title; document.body.classList.add('invideo');
   if (!same || !document.getElementById('yt')) {
     $('#app').innerHTML = `
       <div class="player"><div id="yt"></div><div class="cover" id="cover">Đang ẩn hình — chỉ nghe.<br>Bấm "Hiện hình" để xem lại.</div></div>
       <div class="controls">
-        <button class="pri" id="bPlay">▶ Nghe đoạn này</button>
-        <button id="bBack">⟲ Lùi 5s</button>
-        <button id="bPause">❚❚ Dừng</button>
-        <button id="bRate">Tốc độ ${state.rate}x</button>
-        <button id="bCover">${state.cover ? 'Hiện hình' : 'Ẩn hình'}</button>
+        <button class="pri" data-act="play" data-lbl="play">▶ Nghe đoạn này</button>
+        <button data-act="back">⟲ Lùi 5s</button>
+        <button data-act="pause">❚❚ Dừng</button>
+        <button data-act="rate" data-lbl="rate">Tốc độ ${state.rate}x</button>
+        <button data-act="cover" data-lbl="cover">${state.cover ? 'Hiện hình' : 'Ẩn hình'}</button>
       </div>
+      <nav class="mbar" aria-label="Điều khiển">
+        <button data-act="prev" aria-label="Đoạn trước">‹<small>Đoạn</small></button>
+        <button data-act="back" aria-label="Lùi 5 giây">⟲<small>5 giây</small></button>
+        <button class="pri" data-act="toggle" data-lbl="toggle" aria-label="Nghe hoặc dừng">▶<small>Nghe đoạn</small></button>
+        <button data-act="rate" data-lbl="mrate" aria-label="Tốc độ">${state.rate}x<small>Tốc độ</small></button>
+        <button data-act="cover" data-lbl="mcover" aria-label="Ẩn hoặc hiện hình">${state.cover ? '▣' : '▭'}<small>${state.cover ? 'Hiện hình' : 'Ẩn hình'}</small></button>
+        <button data-act="next" aria-label="Đoạn sau">›<small>Đoạn</small></button>
+      </nav>
       ${renderSummary(v)}
       <div class="tabs" id="tabs"></div>
       <div id="seg"></div>`;
     const d = document.getElementById('sum');
     if (d) d.addEventListener('toggle', () => { try { localStorage.setItem('ytl-sum-open', d.open ? '1' : '0'); } catch(e){} });
     player = null; pendingPlay = null; mountPlayer();
-    $('#bPlay').onclick = () => { const s = curSeg(); playRange(s.start, s.end); };
-    $('#bBack').onclick = () => { if (player && player.getCurrentTime) { const s = curSeg(); playRange(Math.max(s.start, player.getCurrentTime() - 5), s.end); } };
-    $('#bPause').onclick = () => { if (player && player.pauseVideo) { player.pauseVideo(); stopAt = null; } };
-    $('#bRate').onclick = e => { const r = [1, 0.75, 0.9]; state.rate = r[(r.indexOf(state.rate) + 1) % r.length]; e.target.textContent = `Tốc độ ${state.rate}x`; if (player && player.setPlaybackRate) player.setPlaybackRate(state.rate); };
-    $('#bCover').onclick = e => { state.cover = !state.cover; $('#cover').classList.toggle('on', state.cover); e.target.textContent = state.cover ? 'Hiện hình' : 'Ẩn hình'; };
-    $('#cover').classList.toggle('on', state.cover);
-  } else if (player && player.pauseVideo) player.pauseVideo();
-  renderSeg();
+    applyCover(); updateCtl();
+  } else { if (player && player.pauseVideo) player.pauseVideo(); requestAnimationFrame(() => scrollToSeg()); }
+  renderSeg(); updateCtl();
+  const on = document.querySelector('.tabs .on'), tb = $('#tabs'); if (on) tb.scrollLeft = on.offsetLeft - tb.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;
 }
 const curSeg = () => state.video.segments[state.seg];
+let playing = false;
+const isPhone = () => matchMedia('(max-width:700px)').matches;
+const ACT = {
+  play(){ const s = curSeg(); playRange(s.start, s.end); },
+  pause(){ if (player && player.pauseVideo) { player.pauseVideo(); stopAt = null; } },
+  toggle(){ playing ? ACT.pause() : ACT.play(); },
+  back(){ if (player && player.getCurrentTime) { const s = curSeg(); playRange(Math.max(s.start, player.getCurrentTime() - 5), s.end); } },
+  rate(){ const r = [1, 0.75, 0.9]; state.rate = r[(r.indexOf(state.rate) + 1) % r.length]; if (player && player.setPlaybackRate) player.setPlaybackRate(state.rate); updateCtl(); },
+  cover(){ state.cover = !state.cover; try { localStorage.setItem('ytl-cover', state.cover ? '1' : '0'); } catch(e){} applyCover(); updateCtl(); },
+  prev(){ if (state.seg > 0) location.hash = `#v/${state.video.id}/${state.seg}`; },
+  next(){ if (state.seg + 1 < state.video.segments.length) location.hash = `#v/${state.video.id}/${state.seg + 2}`; }
+};
+function applyCover(){
+  const c = $('#cover'), p = $('.player'); if (!c) return;
+  c.classList.toggle('on', state.cover);
+  c.innerHTML = isPhone() ? '<span>🎧 Đang chỉ nghe — bấm <b>Hiện hình</b> để xem video</span>' : '<span>Đang ẩn hình — chỉ nghe.<br>Bấm "Hiện hình" để xem lại.</span>';
+  p.classList.toggle('mini', state.cover);
+}
+function updateCtl(){
+  const set = (k, html) => document.querySelectorAll(`[data-lbl="${k}"]`).forEach(b => b.innerHTML = html);
+  set('rate', `Tốc độ ${state.rate}x`); set('mrate', `${state.rate}x<small>Tốc độ</small>`);
+  set('cover', state.cover ? 'Hiện hình' : 'Ẩn hình');
+  set('mcover', `${state.cover ? '▣' : '▭'}<small>${state.cover ? 'Hiện hình' : 'Ẩn hình'}</small>`);
+  set('toggle', playing ? '❚❚<small>Dừng</small>' : '▶<small>Nghe đoạn</small>');
+  const pv = document.querySelector('.mbar [data-act="prev"]'), nx = document.querySelector('.mbar [data-act="next"]');
+  if (pv && state.video) { pv.disabled = state.seg === 0; nx.disabled = state.seg + 1 >= state.video.segments.length; }
+}
 function renderSummary(v){
   const S = v.summary; if (!S) return '';
-  let open = true; try { open = localStorage.getItem('ytl-sum-open') !== '0'; } catch(e){}
+  let open = !matchMedia('(max-width:700px)').matches; try { const s = localStorage.getItem('ytl-sum-open'); if (s) open = s === '1'; } catch(e){}
   const pts = (S.points || []).map(p => `<li>${esc(p.text)}${p.seg ? `<a onclick="location.hash='#v/${v.id}/${p.seg}'">Đoạn ${p.seg}</a>` : ''}</li>`).join('');
   const voc = (S.vocab || []).map(w => `<span><b>${esc(w.en)}</b> · ${esc(w.vi)}</span>`).join('');
   return `<details class="card sum" id="sum" ${open ? 'open' : ''}><summary><b>Tóm tắt video</b><span class="small">${esc(S.oneLine || '')}</span></summary>
@@ -293,9 +368,16 @@ function renderSeg(){
       <span class="ts">${fmt(l.t)}</span><div><div>${esc(l.en)}</div><div class="vi">${esc(l.vi)}</div></div></div>`;
   }).join('');
   $('#seg').innerHTML = `
+    <div class="card trcard">
+      <div class="row"><b>Transcript</b><span class="spacer"></span>
+        ${state.showTr ? `<button onclick="toggleVi()">${state.showVi ? 'Ẩn nghĩa' : 'Hiện nghĩa'}</button>` : ''}
+        <button onclick="toggleTr()">${state.showTr ? 'Ẩn' : 'Hiện transcript'}</button>
+      </div>
+      ${state.showTr ? `<div class="tr ${state.showVi ? '' : 'novi'}" style="margin-top:10px">${lines}</div>` : `<div class="small" style="margin-top:6px">Đang ẩn để bạn luyện nghe. Bấm "Hiện transcript" để đọc.</div>`}
+    </div>
     <div class="card">
       <h2 class="seg-title">Đoạn ${state.seg + 1}: ${esc(s.title)}</h2>
-      <div class="small">${fmt(s.start)} – ${fmt(s.end)} · Nghe trước, rồi trả lời. Transcript mở sau khi nộp bài.</div>
+      <div class="small">${fmt(s.start)} – ${fmt(s.end)} · Nghe, đọc transcript nếu cần, rồi trả lời.</div>
       ${s.summary ? (sub || state.showSum ? `<div class="segsum"><b>Ý chính đoạn này:</b> ${esc(s.summary)}</div>` : `<div style="margin-top:10px"><button onclick="showSum()">Xem ý chính đoạn (gợi ý)</button></div>`) : ''}
       ${qs}
       <div class="row" style="margin-top:14px">
@@ -305,23 +387,25 @@ function renderSeg(){
               : `<span class="small">Đã chọn ${answered}/${s.questions.length}</span><span class="spacer"></span>
                  <button class="pri" ${answered ? '' : 'disabled'} onclick="submit()">Nộp bài</button>`}
       </div>
-    </div>
-    <div class="card">
-      <div class="row"><b>Transcript</b><span class="spacer"></span>
-        ${state.showTr || sub ? `<button onclick="toggleVi()">${state.showVi ? 'Ẩn' : 'Hiện'} tiếng Việt</button>` : `<button onclick="showTr()">Xem trước (gợi ý)</button>`}
-      </div>
-      ${state.showTr || sub ? `<div class="tr ${state.showVi ? '' : 'novi'}" style="margin-top:10px">${lines}</div>` : `<div class="small" style="margin-top:6px">Đang ẩn để bạn luyện nghe.</div>`}
     </div>`;
   if (sub) saveScore(state.video.id, s.id, correct, s.questions.length), renderTabs();
 }
 window.pick = (qi, oi) => { state.answers[qi] = oi; renderSeg(); };
-window.submit = () => { state.submitted = true; renderSeg(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
-window.retry = () => { state.answers = {}; state.submitted = false; state.showTr = false; state.showSum = false; renderSeg(); };
+window.submit = () => { state.submitted = true; renderSeg(); scrollToSeg(true); };
+function scrollToSeg(toQuestions){
+  let el = $('#seg'); if (!el) return;
+  if (toQuestions) el = $('#seg .seg-title').closest('.card');
+  const off = isPhone() ? ($('.player').getBoundingClientRect().height + 8) : 8;
+  window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - off, behavior: 'smooth' });
+}
+window.retry = () => { state.answers = {}; state.submitted = false; state.showSum = false; renderSeg(); };
 window.showSum = () => { state.showSum = true; renderSeg(); };
-window.showTr = () => { state.showTr = true; renderSeg(); };
-window.toggleVi = () => { state.showVi = !state.showVi; renderSeg(); };
+window.toggleTr = () => { state.showTr = !state.showTr; try { localStorage.setItem('ytl-tr', state.showTr ? '1' : '0'); } catch(e){} renderSeg(); };
+window.toggleVi = () => { state.showVi = !state.showVi; try { localStorage.setItem('ytl-vi', state.showVi ? '1' : '0'); } catch(e){} renderSeg(); };
 window.playLine = i => { const s = curSeg(); const e = i + 1 < s.lines.length ? s.lines[i + 1].t : s.end; playRange(s.lines[i].t, e + 0.3); };
 $('#back').onclick = () => { location.hash = ''; };
+document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b && !b.disabled && ACT[b.dataset.act]) ACT[b.dataset.act](); });
+addEventListener('resize', () => { if (state.video) applyCover(); });
 init();
 </script>
 </body>
