@@ -1,0 +1,382 @@
+{
+  "id": "a2-road-trips",
+  "topic": "doi-song",
+  "youtubeId": "wUKvSlx95xc",
+  "title": "A2 English Listening Practice — Road Trips",
+  "duration": "3:34",
+  "summary": {
+    "oneLine": "Đi road trip ở Mỹ: cần xe tốt, nhạc hay; đường cao tốc, trạm dừng chân, quán ăn ven đường và cảm giác tự do.",
+    "overview": "Road trip là đi xa bằng ô tô, rất phổ biến ở Mỹ. Người ta đi vì không muốn trả tiền vé máy bay, muốn ngắm cảnh dọc đường, hoặc thích sự tự do. Điều đầu tiên cần là một chiếc xe đáng tin cậy: có lần xe nhà anh hỏng giữa đường đi Idaho. Nhạc và podcast giúp chuyến đi vui hơn. Mỹ hợp để đi road trip nhờ hệ thống đường cao tốc tốt, có nhiều trạm dừng chân, nhà nghỉ, quán ăn ven đường. Điều anh thích nhất là cảm giác tự do.",
+    "points": [
+      {
+        "text": "Road trip = đi xa bằng ô tô. Lý do: tránh vé máy bay, ngắm cảnh, thích tự do lái xe.",
+        "seg": 1
+      },
+      {
+        "text": "Cần xe đáng tin cậy (xe hỏng giữa đường đi Idaho); nhạc hay hoặc podcast cho chuyến đi dài.",
+        "seg": 2
+      },
+      {
+        "text": "Đường cao tốc tốt, trạm dừng chân, nhà nghỉ, quán ăn ven đường; và cảm giác tự do.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "road trip",
+        "vi": "chuyến đi bằng ô tô đường dài"
+      },
+      {
+        "en": "destination",
+        "vi": "điểm đến"
+      },
+      {
+        "en": "reliable",
+        "vi": "đáng tin cậy"
+      },
+      {
+        "en": "break down",
+        "vi": "(xe) hỏng"
+      },
+      {
+        "en": "mechanic",
+        "vi": "thợ sửa xe"
+      },
+      {
+        "en": "highway",
+        "vi": "đường cao tốc"
+      },
+      {
+        "en": "rest stop",
+        "vi": "trạm dừng chân"
+      },
+      {
+        "en": "diner",
+        "vi": "quán ăn bình dân kiểu Mỹ"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Road trip là gì và vì sao người Mỹ thích",
+      "start": 0,
+      "end": 62.0,
+      "summary": "Road trip là đi một quãng đường xa bằng ô tô. Kiểu du lịch này rất phổ biến ở Mỹ: có người không muốn trả tiền vé máy bay, có người muốn ngắm cảnh trên đường tới nơi, có người chỉ đơn giản thích sự tự do khi lái xe. Anh đã đi nhiều chuyến và mong đi thêm nữa.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak. Before we start, remember to subscribe to the channel, click on the bell and follow us on Instagram. You ready?",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói. Trước khi bắt đầu, nhớ đăng ký kênh, bấm chuông và theo dõi trên Instagram nhé. Sẵn sàng chưa?"
+        },
+        {
+          "t": 17.5,
+          "en": "So today I'm going to talk about road trips. This is one of my favorite topics, because I love road trips.",
+          "vi": "Hôm nay tôi sẽ nói về road trip. Đây là một chủ đề tôi rất thích, vì tôi mê road trip."
+        },
+        {
+          "t": 25.0,
+          "en": "In case you don't know this term, a road trip is when you travel a long distance by car.",
+          "vi": "Nếu bạn chưa biết thuật ngữ này, road trip là khi bạn đi một quãng đường dài bằng ô tô."
+        },
+        {
+          "t": 30.5,
+          "en": "Let's talk about some different kinds of road trips and how Americans usually take road trips.",
+          "vi": "Hãy nói về vài kiểu road trip và cách người Mỹ thường đi road trip."
+        },
+        {
+          "t": 37.5,
+          "en": "So, this type of traveling is really popular in the US. People take road trips for several different reasons.",
+          "vi": "Kiểu du lịch này rất phổ biến ở Mỹ. Người ta đi road trip vì nhiều lý do khác nhau."
+        },
+        {
+          "t": 45.0,
+          "en": "Maybe they don't want to pay for a flight, maybe they want to see some sights on the way to their destination, or maybe they just like the freedom of driving.",
+          "vi": "Có thể họ không muốn trả tiền vé máy bay, có thể họ muốn ngắm cảnh trên đường tới điểm đến, hoặc đơn giản là thích sự tự do khi lái xe."
+        },
+        {
+          "t": 54.0,
+          "en": "I've taken many road trips throughout the years, and I hope I can take many more in the future.",
+          "vi": "Tôi đã đi nhiều chuyến road trip qua các năm, và mong sẽ đi thêm nhiều nữa."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "What is a \"road trip\"?",
+          "options": [
+            "A trip by train",
+            "A business trip by plane",
+            "Traveling a long distance by car",
+            "A short walk in the city"
+          ],
+          "answer": 2,
+          "explain": "\"A road trip is when you travel a long distance by car.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Which reason for taking a road trip does he NOT mention?",
+          "options": [
+            "They want to save time.",
+            "They don't want to pay for a flight.",
+            "They want to see some sights on the way.",
+            "They like the freedom of driving."
+          ],
+          "answer": 0,
+          "explain": "Anh nêu ba lý do: không muốn trả tiền vé máy bay, muốn ngắm cảnh, thích tự do. Anh không nhắc tới việc tiết kiệm thời gian.",
+          "clue": [
+            5
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Where are road trips really popular, according to him?",
+          "options": [
+            "In the US",
+            "In Asia",
+            "In Europe",
+            "Everywhere except the US"
+          ],
+          "answer": 0,
+          "explain": "\"This type of traveling is really popular in the US.\"",
+          "clue": [
+            4
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Xe đáng tin cậy và nhạc cho chuyến đi",
+      "start": 62.0,
+      "end": 116.0,
+      "summary": "Điều đầu tiên cần cho một chuyến road trip là xe đáng tin cậy. Có lần gia đình anh lái từ Nam California đến bang Idaho, đi được nửa đường thì xe hỏng: phải mang đi sửa và thuê xe khác để đi tiếp, một thảm họa. Điều quan trọng thứ hai là nhạc hay hoặc giải trí khác cho những giờ lái dài; anh còn nghe podcast.",
+      "lines": [
+        {
+          "t": 62.0,
+          "en": "So, the first thing you need if you want to have a good road trip is a reliable car. If you don't have a reliable car, you're taking a big risk.",
+          "vi": "Điều đầu tiên bạn cần cho một chuyến road trip tốt là một chiếc xe đáng tin cậy. Không có xe tốt là bạn đang mạo hiểm lớn."
+        },
+        {
+          "t": 70.5,
+          "en": "One time, my family and I drove from Southern California to the state of Idaho, but around halfway there, our car broke down.",
+          "vi": "Có lần gia đình tôi lái xe từ Nam California tới bang Idaho, nhưng đi được khoảng nửa đường thì xe hỏng."
+        },
+        {
+          "t": 80.0,
+          "en": "We had to take it to a mechanic and then rent a new car to finish the trip. It was a complete disaster, all because we didn't have a reliable car.",
+          "vi": "Chúng tôi phải mang xe đi sửa rồi thuê xe khác để đi nốt. Đúng là một thảm họa, chỉ vì không có xe đáng tin cậy."
+        },
+        {
+          "t": 88.5,
+          "en": "So make sure you've got a good car if you want to take a trip like that.",
+          "vi": "Nên hãy chắc chắn bạn có xe tốt nếu muốn đi một chuyến như vậy."
+        },
+        {
+          "t": 93.5,
+          "en": "Another thing that many people consider important is having good road trip music. If you're going to drive many hours, you probably want to have some good music or other entertainment.",
+          "vi": "Một điều khác nhiều người coi là quan trọng là có nhạc hay cho chuyến đi. Nếu phải lái nhiều giờ, chắc bạn muốn có nhạc hay hoặc thứ gì đó để giải trí."
+        },
+        {
+          "t": 104.0,
+          "en": "If you have this, your road trip will probably be more fun and more exciting. Sometimes I also listen to podcasts while I'm driving.",
+          "vi": "Có những thứ đó, chuyến đi sẽ vui và hào hứng hơn. Đôi khi tôi còn nghe podcast khi lái xe."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "What happened on the trip to Idaho?",
+          "options": [
+            "They got lost.",
+            "Their car broke down around halfway there.",
+            "They ran out of money.",
+            "It snowed heavily."
+          ],
+          "answer": 1,
+          "explain": "\"Around halfway there, our car broke down.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What did they do after the car broke down?",
+          "options": [
+            "They waited for a friend.",
+            "They went back home.",
+            "They took it to a mechanic and rented a new car.",
+            "They took a plane."
+          ],
+          "answer": 2,
+          "explain": "\"We had to take it to a mechanic and then rent a new car to finish the trip.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "A \"reliable\" car is a car that…",
+          "options": [
+            "is very fast",
+            "works well and doesn't break down",
+            "is very expensive",
+            "is new and shiny"
+          ],
+          "answer": 1,
+          "explain": "\"Reliable\" = đáng tin cậy. Câu chuyện xe hỏng giữa đường cho thấy không có xe đáng tin cậy thì rất mạo hiểm.",
+          "clue": [
+            0,
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Besides music, what does he sometimes listen to while driving?",
+          "options": [
+            "The news",
+            "English lessons",
+            "Audiobooks",
+            "Podcasts"
+          ],
+          "answer": 3,
+          "explain": "\"Sometimes I also listen to podcasts while I'm driving.\"",
+          "clue": [
+            5
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Đường cao tốc, trạm dừng, quán ăn và sự tự do",
+      "start": 116.0,
+      "end": 202.0,
+      "summary": "Mỹ là nơi tuyệt vời để đi ô tô vì có hệ thống đường cao tốc tốt, nối cả nước và được bảo trì tốt. Dọc đường có nhiều trạm dừng chân, nhà nghỉ và quán ăn. Anh thích dừng ở quán ăn giữa chốn hoang vu để ăn một bữa no và gặp người thú vị. Ở trạm dừng chân bạn có thể nghỉ, duỗi chân, đi vệ sinh, mua đồ ăn vặt. Điều anh thích nhất ở road trip là cảm giác tự do.",
+      "lines": [
+        {
+          "t": 116.0,
+          "en": "So, one reason why the US is such a great place to travel by car is that it has a good highway system.",
+          "vi": "Một lý do khiến Mỹ là nơi tuyệt vời để đi ô tô là có hệ thống đường cao tốc tốt."
+        },
+        {
+          "t": 122.5,
+          "en": "The whole country is connected by highways, so you can easily travel anywhere, and most of these highways are pretty well maintained.",
+          "vi": "Cả nước được nối bằng đường cao tốc, nên bạn có thể dễ dàng đi bất cứ đâu, và phần lớn đường được bảo trì khá tốt."
+        },
+        {
+          "t": 131.0,
+          "en": "Also, the US has many convenient places for road trippers, such as rest stops, motels and diners, all along the highways.",
+          "vi": "Ngoài ra, Mỹ có nhiều chỗ tiện lợi cho người đi road trip như trạm dừng chân, nhà nghỉ, quán ăn dọc các tuyến cao tốc."
+        },
+        {
+          "t": 139.0,
+          "en": "I've always loved stopping at diners in the middle of nowhere after driving for hours, and enjoying a big, hearty meal. You can encounter some really interesting people at these roadside diners.",
+          "vi": "Tôi luôn thích dừng ở những quán ăn giữa chốn hoang vu sau nhiều giờ lái xe và thưởng thức một bữa thật no. Bạn có thể gặp những người rất thú vị ở các quán ăn ven đường này."
+        },
+        {
+          "t": 153.0,
+          "en": "And as I mentioned, we also have many rest stops along the highways. If you get tired and need a break, you can stop at one of these rest stops and stretch your legs.",
+          "vi": "Như tôi đã nói, dọc cao tốc có nhiều trạm dừng chân. Nếu mệt và cần nghỉ, bạn có thể dừng lại và duỗi chân."
+        },
+        {
+          "t": 163.0,
+          "en": "These stops also have restrooms, and you can usually buy snacks from vending machines there.",
+          "vi": "Những trạm này cũng có nhà vệ sinh, và thường có máy bán đồ ăn vặt."
+        },
+        {
+          "t": 168.0,
+          "en": "One last thing that's so cool about road trips is that they give you a sense of freedom. It feels really cool to be driving down the highway with the ability to go anywhere you want.",
+          "vi": "Một điều tuyệt nữa về road trip là cảm giác tự do. Lái xe trên cao tốc và có thể đi bất cứ đâu mình muốn thật tuyệt."
+        },
+        {
+          "t": 181.0,
+          "en": "This is one of my favorite aspects of road trips.",
+          "vi": "Đây là một trong những điều tôi thích nhất ở road trip."
+        },
+        {
+          "t": 184.0,
+          "en": "All right, that's all for today. Leave a comment and tell me if you've ever taken a road trip, and remember to subscribe to the channel, click on the bell and follow us on Instagram for more English tips and lessons. I'll see you next time.",
+          "vi": "Hôm nay vậy thôi. Hãy bình luận cho tôi biết bạn đã từng đi road trip chưa, và nhớ đăng ký kênh, bấm chuông, theo dõi trên Instagram để có thêm mẹo và bài học. Hẹn gặp lại."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Why is the US a great place to travel by car?",
+          "options": [
+            "There is no traffic.",
+            "Gas is free.",
+            "Cars are cheap to rent.",
+            "It has a good highway system."
+          ],
+          "answer": 3,
+          "explain": "\"It has a good highway system. The whole country is connected by highways.\"",
+          "clue": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What can you do at rest stops?",
+          "options": [
+            "Repair your car",
+            "Buy gas only",
+            "Take a break, stretch your legs, use the restroom and buy snacks",
+            "Sleep in a hotel room"
+          ],
+          "answer": 2,
+          "explain": "\"You can stop at one of these rest stops and stretch your legs. These stops also have restrooms… snacks from vending machines.\"",
+          "clue": [
+            4,
+            5
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What does he love doing at diners?",
+          "options": [
+            "Enjoying a big, hearty meal after driving for hours",
+            "Working on his laptop",
+            "Sleeping",
+            "Buying souvenirs"
+          ],
+          "answer": 0,
+          "explain": "\"Stopping at diners in the middle of nowhere after driving for hours and enjoying a big hearty meal.\"",
+          "clue": [
+            3
+          ]
+        },
+        {
+          "type": "Ý chính",
+          "q": "What is one of his favorite aspects of road trips?",
+          "options": [
+            "Saving money",
+            "The sense of freedom",
+            "Driving very fast",
+            "Meeting famous people"
+          ],
+          "answer": 1,
+          "explain": "\"They give you a sense of freedom… This is one of my favorite aspects of road trips.\"",
+          "clue": [
+            6,
+            7
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 168,
+    "rarePct": 4.3,
+    "avgSent": 15.7
+  },
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2"
+}

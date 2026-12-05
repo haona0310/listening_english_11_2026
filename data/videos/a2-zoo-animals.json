@@ -1,0 +1,388 @@
+{
+  "id": "a2-zoo-animals",
+  "topic": "doi-song",
+  "youtubeId": "2Yk1M6URsCU",
+  "title": "A2 English Listening Practice — Zoo Animals",
+  "duration": "3:42",
+  "summary": {
+    "oneLine": "Một vòng quanh sở thú San Diego: gấu trúc, gấu chó, thú châu Phi, khỉ, khỉ đột, gấu Bắc Cực và chim cánh cụt.",
+    "overview": "Người nói đến từ San Diego, nơi có một trong những sở thú tốt nhất thế giới. Anh đi qua các khu: gấu trúc (ai cũng mê, nhưng anh thấy chán), gấu chó (con vật anh từng nghiên cứu ở đại học), khu thú châu Phi (sư tử thì toàn nằm ngủ, voi thì năng động), khỉ và khỉ đột, khu Bắc Cực với gấu trắng và chim cánh cụt, loài anh rất thích.",
+    "points": [
+      {
+        "text": "Sở thú San Diego nổi tiếng; gấu trúc được yêu thích vì dễ thương và hiếm sở thú có, nhưng anh thấy chúng chán.",
+        "seg": 1
+      },
+      {
+        "text": "Anh thích gấu chó (nhỏ, hay leo cây). Khu thú châu Phi đông khách; sư tử lười, voi năng động.",
+        "seg": 2
+      },
+      {
+        "text": "Khỉ nhỏ hiếu động, khỉ đột trầm hơn nhưng nhìn sát kính rất đáng sợ. Khu Bắc Cực có gấu trắng và chim cánh cụt.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "exhibit",
+        "vi": "khu trưng bày (ở sở thú, bảo tàng)"
+      },
+      {
+        "en": "panda bear",
+        "vi": "gấu trúc"
+      },
+      {
+        "en": "sun bear",
+        "vi": "gấu chó"
+      },
+      {
+        "en": "safari animals",
+        "vi": "thú hoang châu Phi"
+      },
+      {
+        "en": "iconic",
+        "vi": "mang tính biểu tượng"
+      },
+      {
+        "en": "energetic / playful",
+        "vi": "hiếu động / ham chơi"
+      },
+      {
+        "en": "polar bear",
+        "vi": "gấu Bắc Cực"
+      },
+      {
+        "en": "climate",
+        "vi": "khí hậu"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Sở thú San Diego và gấu trúc",
+      "start": 0,
+      "end": 71.5,
+      "summary": "Anh rất thích đi sở thú. Anh đến từ San Diego, nơi có sở thú nổi tiếng thế giới. Con vật nổi tiếng nhất là gấu trúc, vợ anh rất thích, nhưng anh thấy chúng khá chán. Gấu trúc nổi tiếng vì dễ thương và vì chỉ một số sở thú được phép nuôi.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak. You ready?",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói. Sẵn sàng chưa?"
+        },
+        {
+          "t": 9.0,
+          "en": "So today I'm going to talk about the zoo. This is a topic that I really like, because I've always liked going to the zoo.",
+          "vi": "Hôm nay tôi sẽ nói về sở thú. Đây là chủ đề tôi rất thích, vì tôi luôn thích đi sở thú."
+        },
+        {
+          "t": 16.5,
+          "en": "I'm from San Diego, which has one of the best zoos in the world. The San Diego Zoo is famous for its animals and exhibits.",
+          "vi": "Tôi đến từ San Diego, nơi có một trong những sở thú tốt nhất thế giới. Sở thú San Diego nổi tiếng nhờ các loài vật và khu trưng bày."
+        },
+        {
+          "t": 27.5,
+          "en": "I have many great memories from the zoo, and I hope that I get to go again soon.",
+          "vi": "Tôi có nhiều kỷ niệm đẹp ở sở thú, và mong sớm được quay lại."
+        },
+        {
+          "t": 33.0,
+          "en": "Let's talk about the different animals that you can find at a big zoo like the San Diego Zoo.",
+          "vi": "Hãy nói về những loài vật bạn có thể thấy ở một sở thú lớn như sở thú San Diego."
+        },
+        {
+          "t": 38.0,
+          "en": "Let's start with the most famous animal at the zoo: the panda bear. This animal is many people's favorite animal, including my wife's.",
+          "vi": "Bắt đầu với con vật nổi tiếng nhất sở thú: gấu trúc. Đây là con vật yêu thích của nhiều người, kể cả vợ tôi."
+        },
+        {
+          "t": 48.5,
+          "en": "Honestly, I don't know why so many people love pandas, because they seem pretty boring to me. But I think people just find them cute and funny.",
+          "vi": "Thật lòng tôi không hiểu sao nhiều người thích gấu trúc, vì tôi thấy chúng khá chán. Nhưng chắc mọi người thấy chúng dễ thương và buồn cười."
+        },
+        {
+          "t": 57.0,
+          "en": "They're also popular because only certain zoos are allowed to have them. Most zoos around the world don't have any pandas, actually. So that's another reason why the San Diego Zoo is really famous.",
+          "vi": "Chúng nổi tiếng còn vì chỉ một số sở thú được phép nuôi. Thật ra phần lớn sở thú trên thế giới không có gấu trúc. Đó cũng là lý do sở thú San Diego rất nổi tiếng."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Where is the speaker from?",
+          "options": [
+            "New York",
+            "San Diego",
+            "Africa",
+            "Hawaii"
+          ],
+          "answer": 1,
+          "explain": "\"I'm from San Diego, which has one of the best zoos in the world.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What does he think of pandas?",
+          "options": [
+            "They seem pretty boring to him, but his wife loves them.",
+            "They are too energetic.",
+            "They are scary.",
+            "They are his favorite animal."
+          ],
+          "answer": 0,
+          "explain": "\"This animal is many people's favorite animal, including my wife's. Honestly… they seem pretty boring to me.\"",
+          "clue": [
+            5,
+            6
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why are pandas so popular, according to him?",
+          "options": [
+            "They can do tricks.",
+            "They are very big and strong.",
+            "They are cheap to see.",
+            "People find them cute and funny, and only certain zoos can have them."
+          ],
+          "answer": 3,
+          "explain": "\"People just find them cute and funny. They're also popular because only certain zoos are allowed to have them.\"",
+          "clue": [
+            6,
+            7
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Gấu chó và thú hoang châu Phi",
+      "start": 71.5,
+      "end": 135.0,
+      "summary": "Anh thích những loài gấu khác hơn: hồi đại học anh làm dự án về gấu chó, loài gấu nhỏ hay leo cây. Khu thú châu Phi (voi, sư tử, tê giác, hươu cao cổ) rất đông khách vì trẻ em đã thấy chúng trong phim, sách. Sư tử ở sở thú chỉ nằm ngủ, còn voi thì năng động, vung vòi rất vui.",
+      "lines": [
+        {
+          "t": 71.5,
+          "en": "However, I like other types of bears more.",
+          "vi": "Tuy nhiên, tôi thích các loài gấu khác hơn."
+        },
+        {
+          "t": 74.5,
+          "en": "When I was in college, I took an animal biology class, and for one of my projects I studied the sun bear.",
+          "vi": "Hồi đại học, tôi học môn sinh học động vật, và trong một dự án tôi nghiên cứu về gấu chó."
+        },
+        {
+          "t": 82.5,
+          "en": "This is one of my favorite animals, because it's a really unique type of bear. It's smaller than other bears, and it spends a lot of its time climbing trees, which I think is pretty cool.",
+          "vi": "Đây là một trong những con vật tôi thích nhất vì nó là loài gấu rất đặc biệt: nhỏ hơn các loài gấu khác và dành nhiều thời gian leo cây, tôi thấy rất thú vị."
+        },
+        {
+          "t": 95.0,
+          "en": "All right, moving on to safari animals: there are elephants, lions, rhinoceroses, giraffes and a lot of other species.",
+          "vi": "Tiếp theo là thú hoang châu Phi: voi, sư tử, tê giác, hươu cao cổ và nhiều loài khác."
+        },
+        {
+          "t": 102.5,
+          "en": "These exhibits are some of the most popular ones at many zoos, because these animals are so iconic.",
+          "vi": "Những khu này đông khách nhất ở nhiều sở thú vì các loài vật này rất mang tính biểu tượng."
+        },
+        {
+          "t": 110.0,
+          "en": "Children love watching movies and reading books about the wild animals in Africa, so of course they want to see them in real life too.",
+          "vi": "Trẻ em thích xem phim và đọc sách về thú hoang châu Phi, nên tất nhiên các em cũng muốn thấy chúng ngoài đời."
+        },
+        {
+          "t": 118.5,
+          "en": "I've always liked the big cat animals, such as lions, but honestly, they don't do much when you see them at the zoo. They're always just lying down or sleeping.",
+          "vi": "Tôi luôn thích họ mèo lớn như sư tử, nhưng thật ra ở sở thú chúng chẳng làm gì nhiều, lúc nào cũng nằm hoặc ngủ."
+        },
+        {
+          "t": 128.5,
+          "en": "The elephants are more active, and it's always fun to watch them swing their trunks around.",
+          "vi": "Voi thì năng động hơn, xem chúng vung vòi lúc nào cũng vui."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Which animal did he study for a college project?",
+          "options": [
+            "The panda bear",
+            "The polar bear",
+            "The sun bear",
+            "The lion"
+          ],
+          "answer": 2,
+          "explain": "\"For one of my projects I studied the sun bear.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What makes the sun bear unique?",
+          "options": [
+            "It is smaller than other bears and spends a lot of time climbing trees.",
+            "It only eats bamboo.",
+            "It lives in the Arctic.",
+            "It is the biggest bear."
+          ],
+          "answer": 0,
+          "explain": "\"It's smaller than other bears, and it spends a lot of its time climbing trees.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why do children want to see safari animals?",
+          "options": [
+            "They can touch them.",
+            "They are cheap to see.",
+            "They have watched movies and read books about them.",
+            "Their teachers make them."
+          ],
+          "answer": 2,
+          "explain": "\"Children love watching movies and reading books about the wild animals in Africa, so of course they want to see them in real life too.\"",
+          "clue": [
+            5
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What are the lions usually doing at the zoo?",
+          "options": [
+            "Climbing trees",
+            "Lying down or sleeping",
+            "Swimming",
+            "Running and playing"
+          ],
+          "answer": 1,
+          "explain": "\"They're always just lying down or sleeping.\" Voi mới là loài năng động.",
+          "clue": [
+            6,
+            7
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Khỉ, khỉ đột, gấu Bắc Cực và chim cánh cụt",
+      "start": 135.0,
+      "end": 210.0,
+      "summary": "Khỉ nhỏ rất hiếu động, đu từ cây này sang cây khác. Khỉ đột trầm hơn, nhưng đôi khi lại sát tấm kính nhìn thẳng vào bạn, khá đáng sợ. Khu Bắc Cực có gấu trắng, khí hậu hoàn toàn khác với băng, đá và nước lạnh. Có nơi nuôi cả chim cánh cụt, một trong những loài anh thích nhất.",
+      "lines": [
+        {
+          "t": 135.0,
+          "en": "Other popular attractions at the zoo are the monkeys, gorillas and those types of animals.",
+          "vi": "Những điểm thu hút khác ở sở thú là khỉ, khỉ đột và các loài tương tự."
+        },
+        {
+          "t": 140.0,
+          "en": "There are usually some different types of small monkeys that are really energetic and playful. You can always see them swinging from tree to tree and playing with each other.",
+          "vi": "Thường có vài loài khỉ nhỏ rất hiếu động và ham chơi. Lúc nào cũng thấy chúng đu từ cây này sang cây khác và chơi với nhau."
+        },
+        {
+          "t": 152.5,
+          "en": "The gorillas, on the other hand, are usually calmer, but sometimes they get really close to the glass and look right at you. It's actually kind of scary, because it feels like they can reach out and grab you.",
+          "vi": "Ngược lại, khỉ đột thường điềm tĩnh hơn, nhưng đôi khi chúng sát tấm kính và nhìn thẳng vào bạn. Thật ra khá đáng sợ, vì cảm giác như chúng có thể với tay ra tóm lấy bạn."
+        },
+        {
+          "t": 167.0,
+          "en": "One other exhibit that's usually pretty popular is the Arctic exhibit. This is where they have the polar bears.",
+          "vi": "Một khu khác cũng thường rất đông là khu Bắc Cực, nơi có gấu trắng."
+        },
+        {
+          "t": 174.0,
+          "en": "This exhibit is way different from the other exhibits, because it's a completely different climate: it's ice, rocks and cold water.",
+          "vi": "Khu này khác hẳn các khu khác vì khí hậu hoàn toàn khác: băng, đá và nước lạnh."
+        },
+        {
+          "t": 181.5,
+          "en": "Some zoos also have penguins as well, which are some of the funnest animals to watch. They constantly jump in and out of the water, and you get to see the cool way that they swim.",
+          "vi": "Một số sở thú còn có chim cánh cụt, một trong những loài xem vui nhất. Chúng liên tục nhảy lên nhảy xuống nước, và bạn được thấy cách chúng bơi rất hay."
+        },
+        {
+          "t": 196.5,
+          "en": "Penguins are definitely some of my favorite animals. All right, that's all for today. Leave a comment down below and tell me what your favorite animal is. I'll see you next time.",
+          "vi": "Chim cánh cụt chắc chắn là một trong những loài tôi thích nhất. Hôm nay vậy thôi. Hãy bình luận cho tôi biết con vật bạn thích nhất. Hẹn gặp lại."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "How does he describe the small monkeys?",
+          "options": [
+            "Energetic and playful",
+            "Calm and quiet",
+            "Always sleeping",
+            "Scary and dangerous"
+          ],
+          "answer": 0,
+          "explain": "\"Small monkeys that are really energetic and playful.\" Khỉ đột mới là loài \"calmer\".",
+          "clue": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why can the gorillas be kind of scary?",
+          "options": [
+            "They throw things.",
+            "They are bigger than elephants.",
+            "They make loud noises.",
+            "They come close to the glass and look right at you, as if they could grab you."
+          ],
+          "answer": 3,
+          "explain": "\"Sometimes they get really close to the glass and look right at you… it feels like they can reach out and grab you.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What is the Arctic exhibit like?",
+          "options": [
+            "Hot and sandy",
+            "Full of trees",
+            "Ice, rocks and cold water",
+            "Like a farm"
+          ],
+          "answer": 2,
+          "explain": "\"It's a completely different climate: it's ice, rocks and cold water.\" Khu này có gấu trắng.",
+          "clue": [
+            3,
+            4
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What do penguins constantly do?",
+          "options": [
+            "Sleep on the rocks",
+            "Jump in and out of the water",
+            "Climb trees",
+            "Eat fish from visitors"
+          ],
+          "answer": 1,
+          "explain": "\"They constantly jump in and out of the water.\"",
+          "clue": [
+            5
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 161,
+    "rarePct": 7.0,
+    "avgSent": 14.1
+  },
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2"
+}

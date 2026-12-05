@@ -1,0 +1,405 @@
+{
+  "id": "a2-travel",
+  "topic": "doi-song",
+  "youtubeId": "gOMypAhVaXE",
+  "title": "A2 English Listening Practice — Travel",
+  "duration": "3:32",
+  "summary": {
+    "oneLine": "Hawaii, road trip ở Ý, ba lô qua Tây Ban Nha bị rệp cắn, và chuyến bay — mặt tốt và xấu của du lịch.",
+    "overview": "Người nói kể về sở thích du lịch: từng đến Hawaii 6–7 lần nhưng thích vùng quê, rừng núi hơn biển; vừa lái xe qua vùng Tuscany (Ý). Chuyến đi ba lô ở Bồ Đào Nha và Tây Ban Nha thì vất vả, ở nhà nghỉ rẻ và bị rệp cắn ở Madrid, nên anh khuyên đọc đánh giá trước khi đặt phòng. Giờ anh hay ở Airbnb. Phần tệ nhất của du lịch là chuyến bay: trễ, hủy, hai lần phải ngủ ở sân bay.",
+    "points": [
+      {
+        "text": "Đến Hawaii 6–7 lần, nhưng thích vùng quê, rừng, núi hơn biển. Vừa road trip qua Tuscany (Ý).",
+        "seg": 1
+      },
+      {
+        "text": "Đi ba lô ở Bồ Đào Nha và Tây Ban Nha: nhà nghỉ chất lượng thấp, bị rệp cắn ở Madrid. Lời khuyên: đọc đánh giá trước.",
+        "seg": 2
+      },
+      {
+        "text": "Giờ thích Airbnb. Chuyến bay là phần tệ nhất: trễ, hủy, hai lần ngủ lại sân bay.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "countryside",
+        "vi": "vùng quê"
+      },
+      {
+        "en": "road trip",
+        "vi": "chuyến đi bằng ô tô đường dài"
+      },
+      {
+        "en": "backpacking",
+        "vi": "du lịch ba lô"
+      },
+      {
+        "en": "hostel",
+        "vi": "nhà nghỉ giá rẻ, ở chung"
+      },
+      {
+        "en": "bedbugs",
+        "vi": "rệp giường"
+      },
+      {
+        "en": "sensitive skin",
+        "vi": "da nhạy cảm"
+      },
+      {
+        "en": "delay / canceled",
+        "vi": "bị trễ / bị hủy"
+      },
+      {
+        "en": "once in a while",
+        "vi": "thỉnh thoảng"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Hawaii và chuyến road trip qua Tuscany",
+      "start": 0,
+      "end": 87.5,
+      "summary": "Anh rất thích du lịch, từng đến Hawaii 6–7 lần, nơi có biển đẹp và nhịp sống chậm. Nhưng nói chung anh thích vùng quê, rừng, núi hơn biển, nên hay cắm trại và đi road trip. Gần đây anh lái xe qua vùng Tuscany ở Ý và rất khuyên mọi người thử.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak. You ready?",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói. Sẵn sàng chưa?"
+        },
+        {
+          "t": 11.0,
+          "en": "So today I'm going to talk about travel. Traveling is one of the funnest activities. I've always loved traveling.",
+          "vi": "Hôm nay tôi sẽ nói về du lịch. Du lịch là một trong những hoạt động vui nhất. Tôi luôn thích đi du lịch."
+        },
+        {
+          "t": 19.5,
+          "en": "When I was young, my family and I traveled to Hawaii many times.",
+          "vi": "Hồi nhỏ, gia đình tôi đã đi Hawaii nhiều lần."
+        },
+        {
+          "t": 24.5,
+          "en": "In case you don't know much about Hawaii, it's an island in the middle of the Pacific Ocean, and it's also one of the 50 states of the US.",
+          "vi": "Nếu bạn chưa biết nhiều về Hawaii: đó là một hòn đảo giữa Thái Bình Dương, và cũng là một trong 50 bang của Mỹ."
+        },
+        {
+          "t": 33.5,
+          "en": "I've been there about six or seven times — I don't remember how many exactly. It's definitely one of my favorite places in the world.",
+          "vi": "Tôi đã đến đó khoảng sáu, bảy lần, không nhớ chính xác. Đó chắc chắn là một trong những nơi tôi thích nhất thế giới."
+        },
+        {
+          "t": 42.5,
+          "en": "Hawaii has plenty of really beautiful beaches, and the lifestyle there is slow and calm.",
+          "vi": "Hawaii có rất nhiều bãi biển đẹp, và nhịp sống ở đó chậm rãi, yên bình."
+        },
+        {
+          "t": 49.5,
+          "en": "But even though Hawaii is one of my favorite places to travel to, in general I prefer the countryside, the forests or the mountains more than the beach.",
+          "vi": "Nhưng dù Hawaii là nơi tôi rất thích, nói chung tôi thích vùng quê, rừng hay núi hơn là biển."
+        },
+        {
+          "t": 60.5,
+          "en": "So I love taking camping trips and road trips. I've taken a few different road trips through the US before, and I just recently took a road trip through the Tuscany region of Italy.",
+          "vi": "Vì vậy tôi thích đi cắm trại và đi road trip. Tôi đã có vài chuyến road trip khắp nước Mỹ, và gần đây vừa lái xe qua vùng Tuscany của Ý."
+        },
+        {
+          "t": 73.0,
+          "en": "It was one of the most incredible experiences I've ever had. If you ever get the chance to go to Italy, I highly recommend you rent a car and drive through Tuscany. Trust me, you won't be disappointed.",
+          "vi": "Đó là một trong những trải nghiệm tuyệt vời nhất của tôi. Nếu có dịp đến Ý, tôi rất khuyên bạn thuê xe và lái qua Tuscany. Tin tôi đi, bạn sẽ không thất vọng."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "How many times has he been to Hawaii?",
+          "options": [
+            "Never",
+            "About two or three times",
+            "About six or seven times",
+            "More than ten times"
+          ],
+          "answer": 2,
+          "explain": "\"I've been there about six or seven times. I don't remember how many exactly.\"",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "In general, what kind of places does he prefer?",
+          "options": [
+            "Beaches",
+            "The countryside, forests or mountains",
+            "Big cities",
+            "Small islands"
+          ],
+          "answer": 1,
+          "explain": "\"In general I prefer the countryside, the forests or the mountains more than the beach.\" Dù rất thích Hawaii, anh vẫn thích núi rừng hơn biển.",
+          "clue": [
+            6
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Where did he recently take a road trip?",
+          "options": [
+            "Through the Tuscany region of Italy",
+            "Through California",
+            "Through Hawaii",
+            "Through Portugal"
+          ],
+          "answer": 0,
+          "explain": "\"I just recently took a road trip through the Tuscany region of Italy.\"",
+          "clue": [
+            7
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "\"Trust me, you won't be disappointed\" means…",
+          "options": [
+            "You should not trust me.",
+            "You will probably not like it.",
+            "You will definitely enjoy it.",
+            "It is very expensive."
+          ],
+          "answer": 2,
+          "explain": "\"Won't be disappointed\" = sẽ không thất vọng, tức là chắc chắn sẽ thích.",
+          "clue": [
+            8
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Đi ba lô ở Bồ Đào Nha và Tây Ban Nha",
+      "start": 87.5,
+      "end": 148.0,
+      "summary": "Lần đầu đi du lịch ba lô qua Bồ Đào Nha và Tây Ban Nha rất vất vả: đi bộ, đi xe buýt, tàu, lúc nào cũng đeo ba lô nặng. Họ ở nhà nghỉ chất lượng thấp; tệ nhất là anh bị rệp cắn ở Madrid, và vì da nhạy cảm nên nổi mụn sưng khắp tay. Lời khuyên: đọc đánh giá trên mạng trước, đôi khi nên trả thêm tiền để ở chỗ tốt hơn.",
+      "lines": [
+        {
+          "t": 87.5,
+          "en": "Speaking of Europe, I also took a backpacking trip through Portugal and Spain a few years ago.",
+          "vi": "Nhân nói về châu Âu, vài năm trước tôi cũng đi du lịch ba lô qua Bồ Đào Nha và Tây Ban Nha."
+        },
+        {
+          "t": 95.0,
+          "en": "It was my first time backpacking, and it wasn't easy. We spent a lot of time walking and taking buses and trains, and the whole time we had these big backpacks on our backs.",
+          "vi": "Đó là lần đầu tôi đi ba lô và không hề dễ. Chúng tôi đi bộ, đi xe buýt, tàu hỏa rất nhiều, và lúc nào cũng đeo những chiếc ba lô to trên lưng."
+        },
+        {
+          "t": 106.0,
+          "en": "We stayed in some pretty low-quality hostels, and thus we had some bad experiences.",
+          "vi": "Chúng tôi ở mấy nhà nghỉ khá kém chất lượng, nên gặp vài trải nghiệm tồi tệ."
+        },
+        {
+          "t": 112.0,
+          "en": "The worst thing that happened to me was that I was bitten by bedbugs when I was in Madrid.",
+          "vi": "Điều tệ nhất là tôi bị rệp giường cắn khi ở Madrid."
+        },
+        {
+          "t": 118.0,
+          "en": "I don't know if you've ever been bitten by bedbugs before, but it's not a fun experience. And for me it was worse, because I have really sensitive skin.",
+          "vi": "Không biết bạn đã bị rệp cắn bao giờ chưa, nhưng chẳng vui chút nào. Với tôi còn tệ hơn vì da tôi rất nhạy cảm."
+        },
+        {
+          "t": 127.0,
+          "en": "So I didn't just have little red spots on my skin — I had big, swollen sores all over my arms.",
+          "vi": "Nên tôi không chỉ có mấy chấm đỏ nhỏ, mà là những vết sưng to khắp cánh tay."
+        },
+        {
+          "t": 134.0,
+          "en": "So if you plan on staying in hostels when you travel, you should definitely read the online reviews first.",
+          "vi": "Vì vậy nếu bạn định ở nhà nghỉ khi đi du lịch, nhất định phải đọc đánh giá trên mạng trước."
+        },
+        {
+          "t": 141.0,
+          "en": "Sometimes it's better to pay a little more money to stay in a better place.",
+          "vi": "Đôi khi trả thêm chút tiền để ở chỗ tốt hơn lại đáng hơn."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Which countries did he go backpacking through?",
+          "options": [
+            "The US and Mexico",
+            "Italy and France",
+            "Spain and Italy",
+            "Portugal and Spain"
+          ],
+          "answer": 3,
+          "explain": "\"I also took a backpacking trip through Portugal and Spain a few years ago.\" Ý (Italy) là chuyến road trip ở đoạn 1.",
+          "clue": [
+            0
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What was the worst thing that happened to him?",
+          "options": [
+            "He got sick from the food.",
+            "He lost his backpack.",
+            "He was bitten by bedbugs in Madrid.",
+            "He missed his train."
+          ],
+          "answer": 2,
+          "explain": "\"The worst thing that happened to me was that I was bitten by bedbugs when I was in Madrid.\"",
+          "clue": [
+            3
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why was the bedbug experience worse for him?",
+          "options": [
+            "He had no money for a doctor.",
+            "He has really sensitive skin.",
+            "He was allergic to the hostel food.",
+            "He was traveling alone."
+          ],
+          "answer": 1,
+          "explain": "\"For me it was worse, because I have really sensitive skin.\" Nên anh bị sưng to khắp tay.",
+          "clue": [
+            4,
+            5
+          ]
+        },
+        {
+          "type": "Ý chính",
+          "q": "What is his advice about hostels?",
+          "options": [
+            "Never stay in hostels.",
+            "Read the online reviews first; paying a little more can be better.",
+            "Always choose the cheapest one.",
+            "Bring your own bed."
+          ],
+          "answer": 1,
+          "explain": "\"You should definitely read the online reviews first. Sometimes it's better to pay a little more money to stay in a better place.\"",
+          "clue": [
+            6,
+            7
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Airbnb, chuyến bay và tổng kết",
+      "start": 148.0,
+      "end": 212.0,
+      "summary": "Có người chỉ thích khách sạn, có người thích Airbnb; dạo này anh luôn ở Airbnb vì tốt hơn nhà nghỉ. Chuyến bay là phần tệ nhất của du lịch: anh chưa gặp chuyến bay quá tệ, nhưng từng bị trễ lâu, bị hủy chuyến, và hai lần phải ngủ qua đêm ở sân bay. Du lịch có cả mặt tốt và xấu, nhưng thỉnh thoảng đi đâu đó vẫn rất tuyệt.",
+      "lines": [
+        {
+          "t": 148.0,
+          "en": "Some people only like staying in hotels, and other people really like Airbnbs.",
+          "vi": "Có người chỉ thích ở khách sạn, có người lại rất thích Airbnb."
+        },
+        {
+          "t": 153.5,
+          "en": "And lately I've been staying at Airbnbs no matter where I travel. It's definitely better than staying in hostels, in my opinion.",
+          "vi": "Dạo này đi đâu tôi cũng ở Airbnb. Theo tôi, chắc chắn tốt hơn ở nhà nghỉ."
+        },
+        {
+          "t": 163.0,
+          "en": "Another aspect of travel that's really important is the flight. This is probably the worst part about traveling — actually, it is the worst part, definitely.",
+          "vi": "Một khía cạnh quan trọng khác là chuyến bay. Đây có lẽ là phần tệ nhất của du lịch, mà không, chắc chắn là tệ nhất."
+        },
+        {
+          "t": 174.0,
+          "en": "I've been pretty lucky, because I haven't had any really bad flights, but I have had experiences with long delays and canceled flights, which can really ruin your trip.",
+          "vi": "Tôi khá may mắn vì chưa gặp chuyến bay nào thật tệ, nhưng từng bị trễ rất lâu và bị hủy chuyến, điều có thể phá hỏng cả chuyến đi."
+        },
+        {
+          "t": 185.0,
+          "en": "There were two times when I had to spend the night at the airport, which was terrible. I hope you guys don't ever have that experience.",
+          "vi": "Có hai lần tôi phải qua đêm ở sân bay, thật kinh khủng. Mong các bạn không bao giờ phải trải qua."
+        },
+        {
+          "t": 193.5,
+          "en": "So overall, there are good and bad things about traveling, but I think we can all agree that it's nice to travel once in a while.",
+          "vi": "Nói chung, du lịch có cả mặt tốt và xấu, nhưng ai cũng đồng ý rằng thỉnh thoảng đi du lịch thật tuyệt."
+        },
+        {
+          "t": 202.0,
+          "en": "Okay, that's all for today. Leave a comment and tell me your favorite place that you've traveled to. I'll see you next video.",
+          "vi": "Hôm nay vậy thôi. Hãy bình luận cho tôi biết nơi bạn thích nhất từng đến. Hẹn gặp ở video sau."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Where does he usually stay when he travels these days?",
+          "options": [
+            "In Airbnbs",
+            "In a tent",
+            "In hotels",
+            "In hostels"
+          ],
+          "answer": 0,
+          "explain": "\"Lately I've been staying at Airbnbs no matter where I travel.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What does he say is the worst part about traveling?",
+          "options": [
+            "Packing",
+            "Spending money",
+            "The food",
+            "The flight"
+          ],
+          "answer": 3,
+          "explain": "\"Another aspect of travel… is the flight. This is probably the worst part about traveling.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "How many times did he have to spend the night at the airport?",
+          "options": [
+            "Three times",
+            "Never",
+            "Once",
+            "Twice"
+          ],
+          "answer": 3,
+          "explain": "\"There were two times when I had to spend the night at the airport.\"",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "\"It's nice to travel once in a while\" — \"once in a while\" means…",
+          "options": [
+            "sometimes, not very often",
+            "every day",
+            "only once in your life",
+            "for a long time"
+          ],
+          "answer": 0,
+          "explain": "\"Once in a while\" = thỉnh thoảng.",
+          "clue": [
+            5
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 158,
+    "rarePct": 5.1,
+    "avgSent": 14.3
+  },
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2"
+}

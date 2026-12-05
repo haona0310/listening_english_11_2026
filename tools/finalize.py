@@ -39,6 +39,8 @@ if not v.get('shuffled'):
 
 # 3) Trình độ
 st = stats(v); lv, sc = level(st)
+# Cho phép ghi đè trình độ theo nhãn của nhà sản xuất video (vd. kênh ghi rõ A2)
+if v.get('levelOverride'): lv = v['levelOverride']
 v['level'] = lv; v['levelStats'] = st
 json.dump(v, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 

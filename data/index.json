@@ -15,6 +15,10 @@
     {
       "id": "cong-nghe-ai",
       "name": "Công nghệ & AI"
+    },
+    {
+      "id": "doi-song",
+      "name": "Đời sống hằng ngày (A2)"
     }
   ],
   "videos": [
@@ -106,6 +110,81 @@
         "wpm": 115,
         "rarePct": 4.8,
         "avgSent": 11.7
+      }
+    },
+    {
+      "id": "a2-travel",
+      "topic": "doi-song",
+      "youtubeId": "gOMypAhVaXE",
+      "title": "A2 English Listening Practice — Travel",
+      "duration": "3:32",
+      "level": "A",
+      "segments": 3,
+      "questions": 12,
+      "levelStats": {
+        "wpm": 158,
+        "rarePct": 5.1,
+        "avgSent": 14.3
+      }
+    },
+    {
+      "id": "a2-clothes-fashion",
+      "topic": "doi-song",
+      "youtubeId": "audbOVSuCds",
+      "title": "A2 English Listening Practice — Clothes and Fashion",
+      "duration": "3:44",
+      "level": "A",
+      "segments": 3,
+      "questions": 11,
+      "levelStats": {
+        "wpm": 164,
+        "rarePct": 5.4,
+        "avgSent": 13.8
+      }
+    },
+    {
+      "id": "a2-zoo-animals",
+      "topic": "doi-song",
+      "youtubeId": "2Yk1M6URsCU",
+      "title": "A2 English Listening Practice — Zoo Animals",
+      "duration": "3:42",
+      "level": "A",
+      "segments": 3,
+      "questions": 11,
+      "levelStats": {
+        "wpm": 161,
+        "rarePct": 7.0,
+        "avgSent": 14.1
+      }
+    },
+    {
+      "id": "a2-fears",
+      "topic": "doi-song",
+      "youtubeId": "M25ieTfZ1eI",
+      "title": "A2 English Listening Practice — Fears",
+      "duration": "3:56",
+      "level": "A",
+      "segments": 3,
+      "questions": 10,
+      "levelStats": {
+        "wpm": 155,
+        "rarePct": 3.8,
+        "avgSent": 13.8
+      }
+    },
+    {
+      "id": "a2-road-trips",
+      "topic": "doi-song",
+      "youtubeId": "wUKvSlx95xc",
+      "title": "A2 English Listening Practice — Road Trips",
+      "duration": "3:34",
+      "level": "A",
+      "segments": 3,
+      "questions": 11,
+      "levelStats": {
+        "wpm": 168,
+        "rarePct": 4.3,
+        "avgSent": 15.7
       }
     }
   ]
