@@ -52,6 +52,9 @@ if not any(t['id'] == v['topic'] for t in idx['topics']):
     idx['topics'].append({'id': v['topic'], 'name': topic_name})
 entry = {k: v[k] for k in ('id', 'topic', 'youtubeId', 'title', 'duration')}
 entry.update(level=lv, segments=len(v['segments']), questions=sum(len(s['questions']) for s in v['segments']), levelStats=st)
+# Từ khóa cho ô tìm kiếm: câu tóm tắt + từ vựng chính
+S = v.get('summary', {})
+entry['keywords'] = ' '.join([S.get('oneLine', '')] + [w['en'] for w in S.get('vocab', [])])
 ids = [e['id'] for e in idx['videos']]
 if v['id'] in ids: idx['videos'][ids.index(v['id'])] = entry
 else: idx['videos'].append(entry)

@@ -81,6 +81,16 @@ details.sum .sbody{padding:0 16px 16px}
 .badge{display:inline-block;min-width:22px;text-align:center;font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:1px;color:#fff}
 .badge.A{background:#1e8a4c}.badge.B{background:#c27a12}.badge.C{background:#c23b3b}
 .spacer{flex:1}
+.search{position:relative;margin:0 0 10px}
+.search input{width:100%;font:inherit;font-size:16px;padding:11px 40px 11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.search input:focus{outline:2px solid var(--acc);border-color:var(--acc)}
+.search button{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:18px;padding:6px 10px;color:var(--mute)}
+.found{font-size:13px;color:var(--mute);margin:6px 0 0}
+mark{background:var(--mark);color:inherit;border-radius:3px}
+.mode{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:2px 0 10px}
+.mode button{border:0;border-radius:0;padding:8px 14px;font-size:14px;background:var(--card)}
+.mode button.on{background:var(--acc);color:#fff;font-weight:600}
+.modehint{font-size:13px;color:var(--mute);margin-left:8px}
 button,a,.ln,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .mbar{display:none}
 /* ---------- Điện thoại ---------- */
@@ -113,6 +123,8 @@ button,a,.ln,summary{touch-action:manipulation;-webkit-tap-highlight-color:trans
   details.sum>summary{min-height:52px;align-items:center}
   details.sum>summary .small{display:none}
   .tr .ln{padding:10px 8px}
+  .mode button{min-height:44px}
+  .modehint{display:block;margin:0 0 8px}
   .lvbar{flex-wrap:nowrap;overflow-x:auto;margin:0 -12px 6px;padding:0 12px 4px;scrollbar-width:none}
   .lvbar::-webkit-scrollbar{display:none}
   .lvbar button{flex:none;min-height:44px}
@@ -132,7 +144,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const fmt = t => { t = Math.max(0, Math.floor(t)); return Math.floor(t/60) + ':' + String(t%60).padStart(2,'0'); };
 let DATA, player, ytReady = false, stopAt = null, ticker = null;
 let state = { video: null, seg: 0, answers: {}, submitted: false, showTr: false, showVi: true, cover: false, rate: 1 };
-try { state.cover = localStorage.getItem('ytl-cover') === '1'; state.showTr = localStorage.getItem('ytl-tr') !== '0'; state.showVi = localStorage.getItem('ytl-vi') !== '0'; } catch(e){ state.showTr = true; }
+let pausedMid = false, autoStopping = false, following = false, libQ = '';
+try { state.full = localStorage.getItem('ytl-full') === '1'; state.cover = localStorage.getItem('ytl-cover') === '1'; state.showTr = localStorage.getItem('ytl-tr') !== '0'; state.showVi = localStorage.getItem('ytl-vi') !== '0'; } catch(e){ state.showTr = true; }
 
 const store = {
   get(){ try { return JSON.parse(localStorage.getItem('ytl-progress') || '{}'); } catch(e){ return {}; } },
@@ -160,10 +173,13 @@ function mountPlayer(){
         if (pendingPlay) { const p = pendingPlay; pendingPlay = null; playRange(p[0], p[1]); }
       },
       onStateChange: e => {
-        playing = e.data === YT.PlayerState.PLAYING || e.data === YT.PlayerState.BUFFERING; updateCtl();
+        playing = e.data === YT.PlayerState.PLAYING || e.data === YT.PlayerState.BUFFERING;
+        if (e.data === YT.PlayerState.PAUSED) { pausedMid = !autoStopping; autoStopping = false; }
+        if (e.data === YT.PlayerState.PLAYING || e.data === YT.PlayerState.ENDED) pausedMid = false;
+        updateCtl();
         // Phát bằng bất kỳ cách nào (kể cả nút play của YouTube): nếu đang ở trong đoạn hiện tại thì tự dừng ở cuối đoạn
         if (e.data === YT.PlayerState.PLAYING) {
-          if (stopAt == null && state.video) {
+          if (stopAt == null && state.video && !state.full) {
             const s = curSeg(), t = player.getCurrentTime();
             if (t >= s.start - 1 && t < s.end - 0.3) stopAt = s.end;
           }
@@ -179,9 +195,19 @@ function startTicker(){
   ticker = setInterval(() => {
     if (!player || !player.getCurrentTime) return;
     const t = player.getCurrentTime();
-    if (stopAt != null && t >= stopAt) { player.pauseVideo(); stopAt = null; }
+    if (stopAt != null && t >= stopAt) { autoStopping = true; player.pauseVideo(); stopAt = null; }
+    if (state.full && state.video) followSeg(t);
     markNow(t);
   }, 200);
+}
+// Chế độ "Cả video": khi phát qua đoạn khác thì tự chuyển sang đoạn đó (nếu chưa chọn đáp án nào ở đoạn hiện tại)
+function followSeg(t){
+  if (!playing) return;
+  const segs = state.video.segments, s = segs[state.seg];
+  if (t >= s.start - 0.3 && t < s.end) return;
+  const i = segs.findIndex(x => t >= x.start - 0.3 && t < x.end);
+  if (i < 0 || i === state.seg || Object.keys(state.answers).length || state.submitted || following) return;
+  following = true; location.replace(`#v/${state.video.id}/${i + 1}`);
 }
 function playRange(from, to){
   if (!player || !player.seekTo) { pendingPlay = [from, to]; return; } // player chưa sẵn sàng: phát ngay khi sẵn sàng
@@ -218,7 +244,7 @@ async function loadVideo(id){
 }
 async function route(){
   const m = location.hash.match(/^#v\/([^/]+)(?:\/(\d+))?/);
-  clearInterval(ticker); stopAt = null;
+  if (!following) { clearInterval(ticker); stopAt = null; }
   if (m && DATA.videos.some(x => x.id === m[1])) {
     if (!(state.video && state.video.id === m[1])) $('#app').innerHTML = '<div class="card">Đang tải video…</div>';
     try {
@@ -241,9 +267,31 @@ function renderLibrary(){
   let html = `<div class="lvbar">${[['', 'Tất cả'], ['A', 'A · ' + LV.A], ['B', 'B · ' + LV.B], ['C', 'C · ' + LV.C]]
     .map(([k, n]) => `<button class="${cur === k ? 'on' : ''}" onclick="setLevel('${k}')">${n}<span>${cnt(k)}</span></button>`).join('')}</div>
     <p class="lvhint">Trình độ tương đối, chấm theo tốc độ nói, độ hiếm của từ vựng và độ dài câu.</p>`;
-  let shown = 0;
+  html = `<div class="search"><input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Tìm video theo tên, chủ đề…" value="${esc(libQ)}" aria-label="Tìm video"><button id="qx" aria-label="Xóa tìm kiếm" ${libQ ? '' : 'hidden'}>✕</button></div>` + html + '<div id="lib"></div>';
+  $('#app').innerHTML = html;
+  const q = $('#q');
+  q.addEventListener('input', () => { libQ = q.value; $('#qx').hidden = !libQ; renderList(); });
+  $('#qx').onclick = () => { libQ = ''; q.value = ''; $('#qx').hidden = true; renderList(); q.focus(); };
+  renderList();
+}
+// Bỏ dấu tiếng Việt để tìm "doi song" vẫn ra "Đời sống"
+const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+function hl(text, words){
+  if (!words.length) return esc(text);
+  const n = norm(text); const marks = new Array(text.length).fill(false);
+  for (const w of words) { let i = n.indexOf(w); while (i >= 0) { for (let k = i; k < i + w.length; k++) marks[k] = true; i = n.indexOf(w, i + 1); } }
+  let out = '', open = false;
+  for (let i = 0; i < text.length; i++) { if (marks[i] !== open) { out += marks[i] ? '<mark>' : '</mark>'; open = marks[i]; } out += esc(text[i]); }
+  return out + (open ? '</mark>' : '');
+}
+function renderList(){
+  const p = store.get(), cur = getLevel();
+  const words = norm(libQ).split(/\s+/).filter(Boolean);
+  const topicName = id => (DATA.topics.find(t => t.id === id) || {}).name || '';
+  const match = v => words.every(w => norm(v.title + ' ' + topicName(v.topic) + ' ' + (v.keywords || '')).includes(w));
+  let html = '', shown = 0;
   for (const tp of DATA.topics) {
-    const vs = DATA.videos.filter(v => v.topic === tp.id && (!cur || v.level === cur));
+    const vs = DATA.videos.filter(v => v.topic === tp.id && (!cur || v.level === cur) && match(v));
     shown += vs.length;
     if (!vs.length) continue;
     html += `<div class="topic"><h2>${esc(tp.name)}</h2>`;
@@ -253,15 +301,17 @@ function renderLibrary(){
       const tot = v.questions;
       html += `<div class="card vrow" onclick="location.hash='#v/${v.id}'">
         <img src="https://i.ytimg.com/vi/${v.youtubeId}/mqdefault.jpg" alt="" loading="lazy">
-        <div class="meta"><b>${v.level ? `<span class="badge ${esc(v.level)}">${esc(v.level)}</span>` : ''}${esc(v.title)}</b>
+        <div class="meta"><b>${v.level ? `<span class="badge ${esc(v.level)}">${esc(v.level)}</span>` : ''}${hl(v.title, words)}</b>
         <div class="small">${esc(v.duration || '')} · ${n} đoạn${v.levelStats ? ` · ${v.levelStats.wpm} từ/phút` : ''}</div>
         <div class="small">Đã làm ${done}/${n} đoạn${done ? ` · ${pts}/${tot} câu đúng` : ''}</div>
         <div class="bar"><i style="width:${n ? done / n * 100 : 0}%"></i></div></div></div>`;
     }
     html += '</div>';
   }
-  if (!shown) html += `<div class="card">Chưa có video ở trình độ ${esc(cur)}. Chọn mức khác hoặc "Tất cả".</div>`;
-  $('#app').innerHTML = html;
+  if (words.length) html = `<p class="found">Tìm thấy ${shown} video cho “${esc(libQ)}”${cur ? ` ở trình độ ${esc(cur)}` : ''}.</p>` + html;
+  if (!shown) html += words.length ? `<div class="card">Không có video nào khớp. Thử từ khóa khác${cur ? ' hoặc chọn "Tất cả" trình độ' : ''}.</div>`
+                                   : `<div class="card">Chưa có video ở trình độ ${esc(cur)}. Chọn mức khác hoặc "Tất cả".</div>`;
+  $('#lib').innerHTML = html;
 }
 function getLevel(){ try { return localStorage.getItem('ytl-level') || ''; } catch(e){ return ''; } }
 window.setLevel = l => { try { localStorage.setItem('ytl-level', l); } catch(e){} renderLibrary(); };
@@ -276,7 +326,7 @@ function openVideo(v, segIdx){
       <div class="controls">
         <button class="pri" data-act="play" data-lbl="play">▶ Nghe đoạn này</button>
         <button data-act="back">⟲ Lùi 5s</button>
-        <button data-act="pause">❚❚ Dừng</button>
+        <button data-act="pauseResume" data-lbl="pr">❚❚ Dừng</button>
         <button data-act="rate" data-lbl="rate">Tốc độ ${state.rate}x</button>
         <button data-act="cover" data-lbl="cover">${state.cover ? 'Hiện hình' : 'Ẩn hình'}</button>
       </div>
@@ -289,29 +339,47 @@ function openVideo(v, segIdx){
         <button data-act="next" aria-label="Đoạn sau">›<small>Đoạn</small></button>
       </nav>
       ${renderSummary(v)}
+      <div><div class="mode" role="group" aria-label="Chế độ nghe"><button data-act="modeSeg" data-mode="seg">Theo đoạn</button><button data-act="modeFull" data-mode="full">Cả video</button></div><span class="modehint" id="modehint"></span></div>
       <div class="tabs" id="tabs"></div>
       <div id="seg"></div>`;
     const d = document.getElementById('sum');
     if (d) d.addEventListener('toggle', () => { try { localStorage.setItem('ytl-sum-open', d.open ? '1' : '0'); } catch(e){} });
     player = null; pendingPlay = null; mountPlayer();
     applyCover(); updateCtl();
-  } else { if (player && player.pauseVideo) player.pauseVideo(); requestAnimationFrame(() => scrollToSeg()); }
+  } else if (following) {
+    // tự chuyển đoạn khi đang nghe cả video: không dừng, không cuộn trang
+  } else if (state.full && playing && player && player.seekTo) {
+    player.seekTo(v.segments[state.seg].start, true); requestAnimationFrame(() => scrollToSeg());
+  } else { if (player && player.pauseVideo) player.pauseVideo(); pausedMid = false; requestAnimationFrame(() => scrollToSeg()); }
   renderSeg(); updateCtl();
+  if (following) { following = false; if (playing) startTicker(); }
   const on = document.querySelector('.tabs .on'), tb = $('#tabs'); if (on) tb.scrollLeft = on.offsetLeft - tb.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;
 }
 const curSeg = () => state.video.segments[state.seg];
 let playing = false;
 const isPhone = () => matchMedia('(max-width:700px)').matches;
 const ACT = {
-  play(){ const s = curSeg(); playRange(s.start, s.end); },
-  pause(){ if (player && player.pauseVideo) { player.pauseVideo(); stopAt = null; } },
-  toggle(){ playing ? ACT.pause() : ACT.play(); },
-  back(){ if (player && player.getCurrentTime) { const s = curSeg(); playRange(Math.max(s.start, player.getCurrentTime() - 5), s.end); } },
+  play(){ const s = curSeg(); pausedMid = false; playRange(s.start, state.full ? null : s.end); },
+  // Dừng: chỉ tạm dừng, giữ nguyên vị trí và điểm kết thúc đoạn
+  pause(){ if (player && player.pauseVideo) { player.pauseVideo(); pausedMid = true; } },
+  // Tiếp tục: phát tiếp từ chỗ đã dừng
+  resume(){ if (player && player.playVideo) { pausedMid = false; player.playVideo(); startTicker(); } },
+  toggle(){ playing ? ACT.pause() : pausedMid ? ACT.resume() : ACT.play(); },
+  pauseResume(){ playing ? ACT.pause() : pausedMid ? ACT.resume() : ACT.play(); },
+  back(){ if (player && player.getCurrentTime) { const s = curSeg(), t = player.getCurrentTime(); playRange(state.full ? Math.max(0, t - 5) : Math.max(s.start, t - 5), state.full ? null : s.end); } },
+  modeSeg(){ setMode(false); },
+  modeFull(){ setMode(true); },
   rate(){ const r = [1, 0.75, 0.9]; state.rate = r[(r.indexOf(state.rate) + 1) % r.length]; if (player && player.setPlaybackRate) player.setPlaybackRate(state.rate); updateCtl(); },
   cover(){ state.cover = !state.cover; try { localStorage.setItem('ytl-cover', state.cover ? '1' : '0'); } catch(e){} applyCover(); updateCtl(); },
   prev(){ if (state.seg > 0) location.hash = `#v/${state.video.id}/${state.seg}`; },
   next(){ if (state.seg + 1 < state.video.segments.length) location.hash = `#v/${state.video.id}/${state.seg + 2}`; }
 };
+function setMode(full){
+  state.full = full; try { localStorage.setItem('ytl-full', full ? '1' : '0'); } catch(e){}
+  if (full) stopAt = null;
+  else if (playing && player && player.getCurrentTime) { const s = curSeg(), t = player.getCurrentTime(); stopAt = (t >= s.start - 1 && t < s.end) ? s.end : null; if (stopAt == null) { ACT.pause(); pausedMid = false; } }
+  updateCtl();
+}
 function applyCover(){
   const c = $('#cover'), p = $('.player'); if (!c) return;
   c.classList.toggle('on', state.cover);
@@ -323,7 +391,13 @@ function updateCtl(){
   set('rate', `Tốc độ ${state.rate}x`); set('mrate', `${state.rate}x<small>Tốc độ</small>`);
   set('cover', state.cover ? 'Hiện hình' : 'Ẩn hình');
   set('mcover', `${state.cover ? '▣' : '▭'}<small>${state.cover ? 'Hiện hình' : 'Ẩn hình'}</small>`);
-  set('toggle', playing ? '❚❚<small>Dừng</small>' : '▶<small>Nghe đoạn</small>');
+  const startLbl = state.full ? 'Nghe cả bài' : 'Nghe đoạn';
+  set('toggle', playing ? '❚❚<small>Dừng</small>' : pausedMid ? '▶<small>Tiếp tục</small>' : `▶<small>${startLbl}</small>`);
+  set('pr', playing ? '❚❚ Dừng' : pausedMid ? '▶ Tiếp tục' : '❚❚ Dừng');
+  document.querySelectorAll('[data-act="pauseResume"]').forEach(b => b.disabled = !playing && !pausedMid);
+  set('play', state.full ? '▶ Nghe cả video từ đoạn này' : '▶ Nghe đoạn này');
+  document.querySelectorAll('[data-mode]').forEach(b => b.classList.toggle('on', (b.dataset.mode === 'full') === !!state.full));
+  const mh = $('#modehint'); if (mh) mh.textContent = state.full ? 'Phát liền mạch đến hết video, tự chuyển đoạn.' : 'Tự dừng ở cuối mỗi đoạn.';
   const pv = document.querySelector('.mbar [data-act="prev"]'), nx = document.querySelector('.mbar [data-act="next"]');
   if (pv && state.video) { pv.disabled = state.seg === 0; nx.disabled = state.seg + 1 >= state.video.segments.length; }
 }

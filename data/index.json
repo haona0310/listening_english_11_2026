@@ -35,7 +35,8 @@
         "wpm": 182,
         "rarePct": 3.9,
         "avgSent": 14.2
-      }
+      },
+      "keywords": "Đừng chỉ xem hướng dẫn: hãy bắt tay làm, tự phán đoán và lấy lại sự tập trung. secondhand get your hands dirty tutorial first principles judgment sprinter / marathon runner attention span fragmented"
     },
     {
       "id": "break-a-bad-habit-brewer",
@@ -50,7 +51,8 @@
         "wpm": 164,
         "rarePct": 8.7,
         "avgSent": 15.8
-      }
+      },
+      "keywords": "Bỏ thói quen xấu không cần ép bản thân: hãy tò mò quan sát nó. trigger / reward reinforcement craving / urge mindfulness curious / curiosity disenchanted prefrontal cortex cognitive control"
     },
     {
       "id": "10-ways-better-conversation-headlee",
@@ -65,7 +67,8 @@
         "wpm": 170,
         "rarePct": 5.0,
         "avgSent": 13.4
-      }
+      },
+      "keywords": "10 quy tắc trò chuyện, quy về một ý: hãy thật sự quan tâm và lắng nghe người khác. polarized compromise multitask pontificate open-ended question equate condescending stay out of the weeds"
     },
     {
       "id": "claude-code-behind-the-scenes",
@@ -80,7 +83,8 @@
         "wpm": 149,
         "rarePct": 11.1,
         "avgSent": 14.1
-      }
+      },
+      "keywords": "Claude Code lắp ráp prompt thế nào, chạy công cụ ra sao, và cách kiểm soát nó bằng quyền và skill. stateless harness tool call / tool result schema assemble precedence invoke / invocable staging / production"
     },
     {
       "id": "4-step-memorization-method",
@@ -95,7 +99,8 @@
         "wpm": 182,
         "rarePct": 7.7,
         "avgSent": 19.6
-      }
+      },
+      "keywords": "Chỉ học thuộc lòng khi thật cần; khi phải thuộc, biến dữ kiện thành nhân vật kỳ quặc rồi ghép thành câu chuyện. memorize / memorization retention rote repetition forgetting curve spacing effect schema last resort prioritize"
     },
     {
       "id": "introduce-yourself-in-20-words",
@@ -110,7 +115,8 @@
         "wpm": 115,
         "rarePct": 4.8,
         "avgSent": 11.7
-      }
+      },
+      "keywords": "Lời giới thiệu hay là nói bạn làm được gì cho người nghe, trong 20 từ, để họ đáp \"Tell me more\". ramble qualifications elevator pitch sound bite data dump target audience inner critic impostor"
     },
     {
       "id": "a2-travel",
@@ -125,7 +131,8 @@
         "wpm": 158,
         "rarePct": 5.1,
         "avgSent": 14.3
-      }
+      },
+      "keywords": "Hawaii, road trip ở Ý, ba lô qua Tây Ban Nha bị rệp cắn, và chuyến bay — mặt tốt và xấu của du lịch. countryside road trip backpacking hostel bedbugs sensitive skin delay / canceled once in a while"
     },
     {
       "id": "a2-clothes-fashion",
@@ -140,7 +147,8 @@
         "wpm": 164,
         "rarePct": 5.4,
         "avgSent": 13.8
-      }
+      },
+      "keywords": "Phong cách ăn mặc thay đổi theo tuổi: quần áo rộng thùng thình, giày bóng rổ, rồi chỉ cần thoải mái; và các cửa hàng, trung tâm thương mại ở Mỹ. fashion sense baggy clothes phase color-coordinated casual stylish department store mall"
     },
     {
       "id": "a2-zoo-animals",
@@ -155,7 +163,8 @@
         "wpm": 161,
         "rarePct": 7.0,
         "avgSent": 14.1
-      }
+      },
+      "keywords": "Một vòng quanh sở thú San Diego: gấu trúc, gấu chó, thú châu Phi, khỉ, khỉ đột, gấu Bắc Cực và chim cánh cụt. exhibit panda bear sun bear safari animals iconic energetic / playful polar bear climate"
     },
     {
       "id": "a2-fears",
@@ -170,7 +179,8 @@
         "wpm": 155,
         "rarePct": 3.8,
         "avgSent": 13.8
-      }
+      },
+      "keywords": "Những nỗi sợ phổ biến: độ cao, nhện, gián, bóng tối và chú hề — và người nói sợ cái nào. afraid of / scared of heights edge takeoff / landing terrified freaked out creepy clown"
     },
     {
       "id": "a2-road-trips",
@@ -185,7 +195,8 @@
         "wpm": 168,
         "rarePct": 4.3,
         "avgSent": 15.7
-      }
+      },
+      "keywords": "Đi road trip ở Mỹ: cần xe tốt, nhạc hay; đường cao tốc, trạm dừng chân, quán ăn ven đường và cảm giác tự do. road trip destination reliable break down mechanic highway rest stop diner"
     }
   ]
 }
