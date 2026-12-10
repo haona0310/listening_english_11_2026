@@ -57,7 +57,9 @@ tools/build_a2.py          ← dựng các video A2 từ transcript đã làm s�
 ```
 
 Quy trình thêm video:
-1. Gửi link YouTube, kèm file SRT nếu có. Nếu không có SRT, Claude lấy transcript kèm mốc thời gian từ bảng Transcript của YouTube.
+1. Gửi link YouTube, kèm file SRT nếu có. Nếu không có SRT, Claude lấy phụ đề theo thứ tự:
+   - **Ưu tiên:** https://tubetranscript.com/vi (dán link video, lấy transcript kèm mốc thời gian).
+   - **Thử tối đa 3 lần.** Nếu không được, quay lại cách cũ: mở video trên YouTube, bấm "Show transcript" và đọc bảng Transcript.
 2. Claude làm sạch transcript, chia đoạn, soạn câu hỏi, tóm tắt, ý chính, từ khóa và dịch song ngữ.
 3. Chạy `python3 tools/finalize.py data/videos/<id>.json` (thêm `--topic-name "..."` nếu là chủ đề mới).
 4. Commit và push lên GitHub, Netlify tự deploy.
