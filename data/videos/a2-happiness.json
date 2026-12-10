@@ -1,0 +1,379 @@
+{
+  "id": "a2-happiness",
+  "topic": "doi-song",
+  "youtubeId": "hILfe20PsXk",
+  "title": "A2 English Listening Practice — Happiness",
+  "duration": "4:17",
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2",
+  "summary": {
+    "oneLine": "Hạnh phúc đến từ đâu: các mối quan hệ, công việc, sở thích, du lịch — và việc tự chọn để hạnh phúc.",
+    "overview": "Mỗi người nghĩ khác nhau về hạnh phúc: phải đi tìm, đến từ những thứ mình yêu, hay đến từ bên trong. Theo người nói, hạnh phúc chịu ảnh hưởng của cả yếu tố bên trong lẫn bên ngoài: ta có thể chọn hạnh phúc, nhưng hoàn cảnh làm việc đó dễ hay khó hơn. Những thứ giúp ta hạnh phúc: quan hệ tốt với gia đình, bạn bè; công việc mình đam mê; sở thích; du lịch ra khỏi vùng an toàn. Cuối cùng, dù gặp chuyện tiêu cực, ta vẫn có thể chọn nhìn mặt tích cực hoặc bỏ qua và bước tiếp.",
+    "points": [
+      {
+        "text": "Người ta nghĩ khác nhau về hạnh phúc. Với anh, hạnh phúc chịu ảnh hưởng cả bên trong lẫn bên ngoài; ta có thể chọn hạnh phúc.",
+        "seg": 1
+      },
+      {
+        "text": "Quan hệ tốt với gia đình, bạn bè mang lại niềm vui; nên tìm công việc mình thích, ít nhất là không khổ sở.",
+        "seg": 2
+      },
+      {
+        "text": "Sở thích và du lịch giúp ta vui hơn; gặp chuyện xấu, ta vẫn có thể chọn hạnh phúc.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "happiness",
+        "vi": "hạnh phúc"
+      },
+      {
+        "en": "internal / external",
+        "vi": "bên trong / bên ngoài"
+      },
+      {
+        "en": "relationship",
+        "vi": "mối quan hệ"
+      },
+      {
+        "en": "passionate",
+        "vi": "đam mê"
+      },
+      {
+        "en": "dread",
+        "vi": "sợ, ngại (điều sắp đến)"
+      },
+      {
+        "en": "miserable",
+        "vi": "khổ sở"
+      },
+      {
+        "en": "comfort zone",
+        "vi": "vùng an toàn"
+      },
+      {
+        "en": "frustrating",
+        "vi": "gây bực bội"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Hạnh phúc là gì?",
+      "start": 0,
+      "end": 70.5,
+      "summary": "Ai cũng muốn hạnh phúc nên ai cũng quan tâm chủ đề này. Có người nghĩ phải đi tìm hạnh phúc, có người nghĩ có thể luôn hạnh phúc; có người cho rằng hạnh phúc đến từ những thứ, hoạt động và con người mình yêu, có người cho rằng nó đến từ bên trong. Với người nói, hạnh phúc chịu ảnh hưởng cả yếu tố bên trong và bên ngoài: ta có thể chọn hạnh phúc, nhưng mọi thứ xung quanh làm lựa chọn đó dễ hơn hoặc khó hơn.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak.",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói."
+        },
+        {
+          "t": 7.5,
+          "en": "Before we start, remember to download the Listening Time podcast and become a member at patreon.com/listeningtime to receive my listening practice seminars, extra podcast episodes and sound training videos.",
+          "vi": "Trước khi bắt đầu, nhớ tải podcast Listening Time và đăng ký thành viên tại patreon.com/listeningtime để nhận các buổi luyện nghe, tập podcast thêm và video luyện âm."
+        },
+        {
+          "t": 23.0,
+          "en": "Okay, today we're going to talk about happiness. This is a topic that we all love and care about, because everyone wants to be happy.",
+          "vi": "Hôm nay chúng ta sẽ nói về hạnh phúc. Đây là chủ đề ai cũng yêu thích và quan tâm, vì ai cũng muốn hạnh phúc."
+        },
+        {
+          "t": 32.5,
+          "en": "First, let's talk about what happiness is. Some people think that they need to find happiness. Other people think that they can be happy all the time.",
+          "vi": "Trước hết, hạnh phúc là gì? Có người nghĩ họ phải đi tìm hạnh phúc. Có người nghĩ họ có thể hạnh phúc mọi lúc."
+        },
+        {
+          "t": 41.0,
+          "en": "Some people feel that happiness comes from the things, activities and people that they love. Other people think that happiness comes from within us. People have many different opinions about happiness.",
+          "vi": "Có người cảm thấy hạnh phúc đến từ những đồ vật, hoạt động và con người họ yêu quý. Người khác lại nghĩ hạnh phúc đến từ bên trong mỗi người. Mọi người có rất nhiều quan điểm khác nhau về hạnh phúc."
+        },
+        {
+          "t": 57.0,
+          "en": "For me, happiness is influenced by internal and external factors. I think that we can choose to be happy, but the things around us can make it easier or harder to make this choice.",
+          "vi": "Với tôi, hạnh phúc chịu ảnh hưởng của cả yếu tố bên trong và bên ngoài. Tôi nghĩ ta có thể chọn để hạnh phúc, nhưng những thứ xung quanh có thể làm lựa chọn đó dễ hơn hoặc khó hơn."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Why does everyone care about this topic?",
+          "options": [
+            "Because everyone wants to be happy",
+            "Because it is easy",
+            "Because it is on the news",
+            "Because it is about money"
+          ],
+          "answer": 0,
+          "explain": "\"This is a topic that we all love and care about, because everyone wants to be happy.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "\"Happiness comes from within us\" means happiness comes from…",
+          "options": [
+            "inside ourselves",
+            "money and things",
+            "the weather",
+            "other people"
+          ],
+          "answer": 0,
+          "explain": "\"From within us\" = từ bên trong chính mình, đối lập với \"things, activities and people that they love\".",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Ý chính",
+          "q": "What is the speaker's own opinion about happiness?",
+          "options": [
+            "It only comes from money.",
+            "It is influenced by internal and external factors; we can choose it, but things around us make it easier or harder.",
+            "It only comes from other people.",
+            "Nobody can be happy all the time, so don't try."
+          ],
+          "answer": 1,
+          "explain": "\"Happiness is influenced by internal and external factors. I think that we can choose to be happy, but the things around us can make it easier or harder.\"",
+          "clue": [
+            5
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Các mối quan hệ và công việc",
+      "start": 70.5,
+      "end": 147.5,
+      "summary": "Quan hệ tốt với gia đình giúp cuộc sống tốt hơn, còn mâu thuẫn trong gia đình gây nhiều căng thẳng. Bạn bè cũng vậy: có bạn đáng tin, quan tâm mình thì vui; không có bạn tốt thì buồn. Có người độc lập không cần nhiều bạn, có người vui hơn khi đông bạn. Công việc mình đam mê mang lại sự hài lòng, nhưng nhiều người ngại đi làm sáng thứ Hai và chỉ mong cuối tuần. Nên tìm một nghề mình thích; không cần yêu nó, nhưng đừng khổ sở.",
+      "lines": [
+        {
+          "t": 70.5,
+          "en": "Let's talk about some of the things that might make us happy. Of course, having good relationships can make us happy.",
+          "vi": "Hãy nói về những thứ có thể khiến ta hạnh phúc. Tất nhiên, có những mối quan hệ tốt khiến ta hạnh phúc."
+        },
+        {
+          "t": 77.0,
+          "en": "If you have good relationships with your family members, life is better. However, if you have problems with your family, or fights with your family members, this can cause a lot of stress.",
+          "vi": "Nếu bạn có quan hệ tốt với người trong gia đình, cuộc sống tốt đẹp hơn. Nhưng nếu có vấn đề hay cãi nhau với gia đình, điều đó gây rất nhiều căng thẳng."
+        },
+        {
+          "t": 88.5,
+          "en": "The same thing applies to friendships. If we have friends who we can trust and who care about us, this gives us joy.",
+          "vi": "Tình bạn cũng vậy. Nếu có những người bạn mình tin tưởng và quan tâm mình, ta thấy vui."
+        },
+        {
+          "t": 97.0,
+          "en": "But on the other hand, if you don't have good friends, or if you have problems with your friends, this can make you unhappy.",
+          "vi": "Ngược lại, nếu không có bạn tốt hoặc có vấn đề với bạn bè, bạn có thể thấy không vui."
+        },
+        {
+          "t": 103.5,
+          "en": "Some people are more independent and they don't need many friends, but other people are happier with many friends.",
+          "vi": "Có người độc lập hơn và không cần nhiều bạn, nhưng có người lại vui hơn khi có nhiều bạn."
+        },
+        {
+          "t": 112.0,
+          "en": "Another thing that sometimes makes people happy is their work. If you're passionate about your job, then working can make you feel satisfied.",
+          "vi": "Một thứ khác đôi khi khiến người ta hạnh phúc là công việc. Nếu bạn đam mê công việc, đi làm sẽ khiến bạn thấy hài lòng."
+        },
+        {
+          "t": 120.0,
+          "en": "But many people have jobs that they don't like. They dread going to work on Monday mornings, and they're always looking forward to the weekend.",
+          "vi": "Nhưng nhiều người làm công việc họ không thích. Họ ngại đi làm mỗi sáng thứ Hai và lúc nào cũng mong đến cuối tuần."
+        },
+        {
+          "t": 132.5,
+          "en": "So these people might be unhappy on weekdays and happy on weekends. This isn't the ideal situation.",
+          "vi": "Nên những người này có thể buồn vào ngày thường và vui vào cuối tuần. Đó không phải tình huống lý tưởng."
+        },
+        {
+          "t": 139.5,
+          "en": "It's important to find a career that you enjoy. You don't have to love it, but you shouldn't be miserable either.",
+          "vi": "Điều quan trọng là tìm một nghề mình thích. Bạn không cần phải yêu nó, nhưng cũng không nên thấy khổ sở."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "What can problems or fights with your family cause?",
+          "options": [
+            "A lot of stress",
+            "Better relationships",
+            "More friends",
+            "More free time"
+          ],
+          "answer": 0,
+          "explain": "\"If you have problems with your family or fights with your family members, this can cause a lot of stress.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What kind of friends give us joy?",
+          "options": [
+            "Friends from work",
+            "Friends who live far away",
+            "Friends who are rich",
+            "Friends we can trust and who care about us"
+          ],
+          "answer": 3,
+          "explain": "\"If we have friends who we can trust and who care about us, this gives us joy.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "\"They dread going to work on Monday mornings\" means they…",
+          "options": [
+            "work only on Mondays",
+            "really don't want to go and feel bad about it",
+            "love Monday mornings",
+            "are always late on Mondays"
+          ],
+          "answer": 1,
+          "explain": "\"Dread\" = sợ, ngại điều sắp đến. Câu sau: họ luôn mong đến cuối tuần.",
+          "clue": [
+            6
+          ]
+        },
+        {
+          "type": "Ý chính",
+          "q": "What is his advice about careers?",
+          "options": [
+            "Money is more important than happiness.",
+            "Only work on weekends.",
+            "You must love your job.",
+            "Find a career you enjoy — you don't have to love it, but you shouldn't be miserable."
+          ],
+          "answer": 3,
+          "explain": "\"It's important to find a career that you enjoy. You don't have to love it, but you shouldn't be miserable either.\"",
+          "clue": [
+            8
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Sở thích, du lịch và chọn để hạnh phúc",
+      "start": 147.5,
+      "end": 245.0,
+      "summary": "Sở thích giúp ta vui trong thời gian rảnh; anh luôn thấy hạnh phúc hơn khi dành thời gian trong tuần cho sở thích. Du lịch giúp ta ra khỏi vùng an toàn, khám phá điều mới và biết trân trọng thế giới. Cuối cùng, ta có thể chọn hạnh phúc dù mọi thứ chưa hoàn hảo: khi gặp chuyện tiêu cực, hãy tìm điểm tích cực hoặc bỏ qua và bước tiếp. Không dễ, nhưng ta có thể chọn hạnh phúc trong nhiều tình huống.",
+      "lines": [
+        {
+          "t": 147.5,
+          "en": "All right, another thing that makes people happy is having hobbies. When you find activities that you like, you can have a lot of fun in your free time.",
+          "vi": "Một điều khác khiến người ta hạnh phúc là có sở thích. Khi tìm được hoạt động mình thích, bạn sẽ có nhiều niềm vui trong thời gian rảnh."
+        },
+        {
+          "t": 156.0,
+          "en": "I always feel happier when I dedicate some time during the week to my hobbies. There are so many different hobbies to choose from, so I think everyone can find one.",
+          "vi": "Tôi luôn thấy vui hơn khi dành chút thời gian trong tuần cho sở thích. Có rất nhiều sở thích để chọn, nên tôi nghĩ ai cũng tìm được một cái."
+        },
+        {
+          "t": 167.5,
+          "en": "One more thing that can make people happy is traveling. When you leave your comfort zone and discover new things, places and people, it helps you appreciate the world. I think most people experience positive feelings when they go to new places.",
+          "vi": "Một thứ nữa có thể khiến ta hạnh phúc là du lịch. Khi bạn rời vùng an toàn và khám phá những điều, nơi chốn và con người mới, bạn biết trân trọng thế giới hơn. Tôi nghĩ hầu hết mọi người đều có cảm xúc tích cực khi đến nơi mới."
+        },
+        {
+          "t": 182.5,
+          "en": "Lastly, let's talk about choosing to be happy. I mentioned that I think there are things that make it easier to be happy, but we can choose to be happy even if things aren't perfect.",
+          "vi": "Cuối cùng, hãy nói về việc chọn để hạnh phúc. Tôi đã nói có những thứ giúp ta dễ hạnh phúc hơn, nhưng ta có thể chọn hạnh phúc dù mọi thứ chưa hoàn hảo."
+        },
+        {
+          "t": 194.0,
+          "en": "If something negative happens to you, you don't need to automatically feel unhappy. You can find the positive in the situation, or sometimes you can ignore it and move on.",
+          "vi": "Nếu có chuyện tiêu cực xảy ra, bạn không nhất thiết phải thấy buồn ngay. Bạn có thể tìm điểm tích cực trong tình huống, hoặc đôi khi bỏ qua và bước tiếp."
+        },
+        {
+          "t": 206.0,
+          "en": "There are many negative, frustrating and inconvenient things in life. However, these things don't always need to affect our happiness. It's not easy, but I think we can choose to be happy in many of these situations.",
+          "vi": "Cuộc sống có nhiều điều tiêu cực, bực bội và bất tiện. Nhưng chúng không nhất thiết lúc nào cũng ảnh hưởng đến hạnh phúc của ta. Không dễ, nhưng tôi nghĩ ta có thể chọn hạnh phúc trong nhiều tình huống như vậy."
+        },
+        {
+          "t": 222.0,
+          "en": "Okay, that's all for today. Remember to download the Listening Time podcast and become a member at patreon.com/listeningtime. Also, subscribe to the channel, click on the bell and follow us on Instagram. I'll see you next time.",
+          "vi": "Hôm nay vậy thôi. Nhớ tải podcast Listening Time và đăng ký thành viên tại patreon.com/listeningtime. Đăng ký kênh, bấm chuông và theo dõi trên Instagram nhé. Hẹn gặp lại."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "When does he always feel happier?",
+          "options": [
+            "When he works on weekends",
+            "When he dedicates some time during the week to his hobbies",
+            "When he stays at home",
+            "When he buys new things"
+          ],
+          "answer": 1,
+          "explain": "\"I always feel happier when I dedicate some time during the week to my hobbies.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "\"Leave your comfort zone\" means…",
+          "options": [
+            "leave your job",
+            "sleep more",
+            "do new, unfamiliar things",
+            "go home to rest"
+          ],
+          "answer": 2,
+          "explain": "\"Comfort zone\" = vùng an toàn, những gì quen thuộc. Rời khỏi nó tức là thử điều mới, như khám phá nơi chốn và con người mới.",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What can you do when something negative happens?",
+          "options": [
+            "Tell everyone about it",
+            "Always feel unhappy",
+            "Find the positive, or ignore it and move on",
+            "Stay at home"
+          ],
+          "answer": 2,
+          "explain": "\"You can find the positive in the situation, or sometimes you can ignore it and move on.\"",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Ý chính",
+          "q": "What is his final message?",
+          "options": [
+            "Only lucky people are happy.",
+            "Negative things always ruin our happiness.",
+            "Even when things aren't perfect, we can often choose to be happy.",
+            "Happiness only comes from traveling."
+          ],
+          "answer": 2,
+          "explain": "\"We can choose to be happy even if things aren't perfect… It's not easy, but I think we can choose to be happy in many of these situations.\"",
+          "clue": [
+            3,
+            5
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 152,
+    "rarePct": 3.4,
+    "avgSent": 12.7
+  }
+}

@@ -65,3 +65,4 @@ Quy trình thêm video:
 ### Ghi chú về trình độ
 - A/B/C là thang **tương đối** của app: mỗi tiêu chí 0–2 điểm, tổng 0–1 là A, 2–4 là B, 5–6 là C.
 - Có thể ghi đè bằng trường `levelOverride` trong file video. Ví dụ, các video của kênh Listening Time được gán A theo nhãn A2 của kênh, dù công cụ chấm là B vì người nói khá nhanh (~160 từ/phút).
+- Một số video trong playlist A2 (Nature, Cars and Driving, Elementary School, Reading and Books, 4th of July) có phụ đề tự động bị YouTube nhận nhầm ngôn ngữ (Hà Lan/Việt), còn Museums không có phụ đề, nên không lấy được transcript tiếng Anh và chưa thêm vào app.

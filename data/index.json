@@ -197,6 +197,86 @@
         "avgSent": 15.7
       },
       "keywords": "Đi road trip ở Mỹ: cần xe tốt, nhạc hay; đường cao tốc, trạm dừng chân, quán ăn ven đường và cảm giác tự do. road trip destination reliable break down mechanic highway rest stop diner"
+    },
+    {
+      "id": "a2-seasons",
+      "topic": "doi-song",
+      "youtubeId": "GH7x5w7mtjE",
+      "title": "A2 English Listening Practice — Seasons",
+      "duration": "4:34",
+      "level": "A",
+      "segments": 3,
+      "questions": 12,
+      "levelStats": {
+        "wpm": 155,
+        "rarePct": 2.2,
+        "avgSent": 13.8
+      },
+      "keywords": "Bốn mùa: xuân mang lại sự sống, hè là mùa anh thích nhất, thu lá đổi màu ở Oregon, đông có thể khổ sở hoặc tuyệt vời. fall / autumn bloom region landscape daylight saving time summer break mild miserable"
+    },
+    {
+      "id": "a2-dentist",
+      "topic": "doi-song",
+      "youtubeId": "irGnL5nzR0Y",
+      "title": "A2 English Listening Practice — Dentist",
+      "duration": "4:22",
+      "level": "A",
+      "segments": 3,
+      "questions": 11,
+      "levelStats": {
+        "wpm": 149,
+        "rarePct": 11.8,
+        "avgSent": 13.2
+      },
+      "keywords": "Đi khám răng: cạo cao răng, chảy máu nướu, sâu răng, chỉ nha khoa, niềng răng và chi phí ở Mỹ so với Mexico. checkup plaque gums floss cavity braces orthodontist dental insurance"
+    },
+    {
+      "id": "a2-happiness",
+      "topic": "doi-song",
+      "youtubeId": "hILfe20PsXk",
+      "title": "A2 English Listening Practice — Happiness",
+      "duration": "4:17",
+      "level": "A",
+      "segments": 3,
+      "questions": 11,
+      "levelStats": {
+        "wpm": 152,
+        "rarePct": 3.4,
+        "avgSent": 12.7
+      },
+      "keywords": "Hạnh phúc đến từ đâu: các mối quan hệ, công việc, sở thích, du lịch — và việc tự chọn để hạnh phúc. happiness internal / external relationship passionate dread miserable comfort zone frustrating"
+    },
+    {
+      "id": "a2-coffee",
+      "topic": "doi-song",
+      "youtubeId": "Hi8Z1aQT3Lw",
+      "title": "A2 English Listening Practice — Coffee",
+      "duration": "4:30",
+      "level": "A",
+      "segments": 3,
+      "questions": 12,
+      "levelStats": {
+        "wpm": 145,
+        "rarePct": 5.9,
+        "avgSent": 13.8
+      },
+      "keywords": "Quan hệ của anh với cà phê, cà phê cốc lớn kiểu Mỹ và espresso kiểu châu Âu, và quán cà phê như nơi làm việc, thư giãn. caffeine anxious beverage dependent on creamer espresso shot savor to go"
+    },
+    {
+      "id": "a2-names",
+      "topic": "doi-song",
+      "youtubeId": "_Y4NVXuPAfc",
+      "title": "A2 English Listening Practice — Names",
+      "duration": "4:19",
+      "level": "A",
+      "segments": 3,
+      "questions": 11,
+      "levelStats": {
+        "wpm": 147,
+        "rarePct": 3.7,
+        "avgSent": 13.7
+      },
+      "keywords": "Cách đặt tên ở Mỹ và Mexico, và biệt danh (Robert là Bob, William là Bill). first / middle / last name naming custom traditional biblical invent keep nickname close with"
     }
   ]
 }

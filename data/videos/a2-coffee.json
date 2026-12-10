@@ -1,0 +1,399 @@
+{
+  "id": "a2-coffee",
+  "topic": "doi-song",
+  "youtubeId": "Hi8Z1aQT3Lw",
+  "title": "A2 English Listening Practice — Coffee",
+  "duration": "4:30",
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2",
+  "summary": {
+    "oneLine": "Quan hệ của anh với cà phê, cà phê cốc lớn kiểu Mỹ và espresso kiểu châu Âu, và quán cà phê như nơi làm việc, thư giãn.",
+    "overview": "Người nói không uống cà phê mỗi ngày và không cần nó để tỉnh táo; uống nhiều caffeine còn khiến anh bồn chồn. Nhưng anh thích đồ uống nóng nên vẫn hay gọi cà phê khi ăn sáng. Ở Mỹ, người ta uống cả cốc lớn, thêm kem và đường (bố mẹ anh thích vị vani, hạt phỉ), còn ở nhiều nước châu Âu phổ biến hơn là espresso: cốc nhỏ, đậm. Anh thích uống cốc lớn để nhâm nhi. Quán cà phê không chỉ để uống: người ta làm việc, gặp bạn, đọc sách, thư giãn; anh thích làm việc ở quán vì có cảm hứng hơn.",
+    "points": [
+      {
+        "text": "Anh không cần cà phê, uống nhiều caffeine thì bồn chồn, nhưng thích đồ uống nóng nên vẫn hay uống.",
+        "seg": 1
+      },
+      {
+        "text": "Mỹ: cốc lớn, thêm kem và đường. Châu Âu: espresso nhỏ và đậm. Anh thích cốc lớn để nhâm nhi.",
+        "seg": 2
+      },
+      {
+        "text": "Quán cà phê để làm việc, gặp bạn, đọc sách, thư giãn; anh làm việc ở quán thấy có cảm hứng hơn.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "caffeine",
+        "vi": "caffeine (chất trong cà phê)"
+      },
+      {
+        "en": "anxious",
+        "vi": "lo lắng, bồn chồn"
+      },
+      {
+        "en": "beverage",
+        "vi": "đồ uống"
+      },
+      {
+        "en": "dependent on",
+        "vi": "phụ thuộc vào"
+      },
+      {
+        "en": "creamer",
+        "vi": "kem pha cà phê"
+      },
+      {
+        "en": "espresso shot",
+        "vi": "một ly espresso nhỏ"
+      },
+      {
+        "en": "savor",
+        "vi": "nhâm nhi, thưởng thức"
+      },
+      {
+        "en": "to go",
+        "vi": "mang đi"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Tôi và cà phê",
+      "start": 0,
+      "end": 104.0,
+      "summary": "Anh không uống cà phê mỗi ngày và không cần nó để tỉnh táo hay làm việc hiệu quả; uống nhiều caffeine còn khiến anh bồn chồn, mệt cả ngày. Nhưng anh rất thích đồ uống nóng (cà phê, trà, sô-cô-la nóng, nước táo nóng), nên vẫn thích uống cà phê: hay gọi khi ăn sáng ở nhà hàng, đôi khi uống ở nhà. Anh biết nhiều người phụ thuộc vào cà phê, không thể bắt đầu ngày mới nếu thiếu nó.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak.",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói."
+        },
+        {
+          "t": 7.5,
+          "en": "Before we start, remember to download the Listening Time podcast. And if you want my specialized training to help you improve your listening, then become a member at patreon.com/listeningtime.",
+          "vi": "Trước khi bắt đầu, nhớ tải podcast Listening Time. Nếu muốn bài luyện chuyên sâu giúp cải thiện khả năng nghe, hãy đăng ký thành viên tại patreon.com/listeningtime."
+        },
+        {
+          "t": 30.0,
+          "en": "Remember, you'll get my advanced podcast, which will help you reach an advanced level of listening.",
+          "vi": "Nhớ là bạn sẽ nhận được podcast nâng cao, giúp bạn đạt trình độ nghe cao cấp."
+        },
+        {
+          "t": 35.5,
+          "en": "Okay, today we're going to talk about coffee. For some of you, this might be a really important topic — that depends on how much you like this drink.",
+          "vi": "Hôm nay chúng ta sẽ nói về cà phê. Với một số bạn, đây có thể là chủ đề rất quan trọng, tùy bạn thích thức uống này đến mức nào."
+        },
+        {
+          "t": 45.0,
+          "en": "Let me first talk about my relationship with coffee. I'm not an everyday coffee drinker, and I don't need coffee to feel awake or productive.",
+          "vi": "Trước hết, tôi sẽ nói về \"mối quan hệ\" của tôi với cà phê. Tôi không uống cà phê hằng ngày, và không cần cà phê để tỉnh táo hay làm việc hiệu quả."
+        },
+        {
+          "t": 55.5,
+          "en": "In fact, sometimes caffeine can be hard for my body to handle. If I drink too much of it, I might feel anxious or just bad throughout the rest of the day. So as you can see, I don't need coffee in my life.",
+          "vi": "Thật ra đôi khi cơ thể tôi khó chịu với caffeine. Uống nhiều quá, tôi có thể thấy bồn chồn hoặc mệt suốt phần còn lại của ngày. Nên như bạn thấy, tôi không cần cà phê trong cuộc sống."
+        },
+        {
+          "t": 71.5,
+          "en": "However, on the other hand, I really like warm beverages. It doesn't matter if it's coffee, tea, hot chocolate, apple cider or any other hot drink — I've always loved these types of drinks.",
+          "vi": "Tuy nhiên, tôi rất thích đồ uống nóng. Cà phê, trà, sô-cô-la nóng, nước táo nóng hay đồ uống nóng nào cũng được, tôi luôn thích những thứ này."
+        },
+        {
+          "t": 84.0,
+          "en": "So even though I don't need coffee, I actually do like drinking it. I often order coffee when I eat breakfast at restaurants, and I even drink it at home sometimes.",
+          "vi": "Nên dù không cần cà phê, tôi vẫn thích uống. Tôi hay gọi cà phê khi ăn sáng ở nhà hàng, và đôi khi còn uống ở nhà."
+        },
+        {
+          "t": 94.5,
+          "en": "But I know many people who are dependent on coffee, and who couldn't imagine starting their day without it.",
+          "vi": "Nhưng tôi biết nhiều người phụ thuộc vào cà phê, không thể tưởng tượng bắt đầu ngày mới mà thiếu nó."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Is he an everyday coffee drinker?",
+          "options": [
+            "No, and he doesn't need coffee to feel awake.",
+            "Yes, he drinks it every morning.",
+            "No, he never drinks coffee.",
+            "Yes, he drinks five cups a day."
+          ],
+          "answer": 0,
+          "explain": "\"I'm not an everyday coffee drinker, and I don't need coffee to feel awake or productive.\" Anh vẫn uống, chỉ là không hằng ngày.",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "How might he feel if he drinks too much caffeine?",
+          "options": [
+            "Sleepy",
+            "Anxious or just bad for the rest of the day",
+            "Hungry",
+            "Very happy"
+          ],
+          "answer": 1,
+          "explain": "\"If I drink too much of it, I might feel anxious or just bad throughout the rest of the day.\"",
+          "clue": [
+            5
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why does he still like drinking coffee?",
+          "options": [
+            "It is cheap.",
+            "His doctor told him to.",
+            "He needs it to work.",
+            "He really likes warm beverages."
+          ],
+          "answer": 3,
+          "explain": "\"I really like warm beverages… So even though I don't need coffee, I actually do like drinking it.\"",
+          "clue": [
+            6,
+            7
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "People who are \"dependent on coffee\"…",
+          "options": [
+            "only drink coffee at night",
+            "sell coffee",
+            "need coffee and can't start their day without it",
+            "never drink coffee"
+          ],
+          "answer": 2,
+          "explain": "\"Dependent on\" = phụ thuộc vào. Câu giải thích: \"couldn't imagine starting their day without it\".",
+          "clue": [
+            8
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Cà phê kiểu Mỹ và espresso kiểu châu Âu",
+      "start": 104.0,
+      "end": 183.0,
+      "summary": "Ở Mỹ, người ta thường uống cả cốc lớn, thêm kem pha cà phê hoặc đường. Bố mẹ anh luôn có kem nhiều vị như vani, hạt phỉ, cho thật nhiều đến khi ngọt, và hay rót thêm cốc thứ hai buổi sáng. Ở nhiều nước châu Âu, phổ biến hơn là espresso: ly nhỏ, đậm đặc, vị mạnh hơn. Anh mới uống espresso một hai lần, và thích cốc lớn hơn vì muốn nhâm nhi lâu.",
+      "lines": [
+        {
+          "t": 104.0,
+          "en": "Okay, let's talk about the differences between coffee in different parts of the world.",
+          "vi": "Hãy nói về sự khác nhau của cà phê ở các nơi trên thế giới."
+        },
+        {
+          "t": 108.0,
+          "en": "In the US, it's really common for people to drink a full cup of coffee. They fill up their mug and add sweeteners like coffee creamer or sugar.",
+          "vi": "Ở Mỹ, người ta rất hay uống cả một cốc cà phê đầy. Họ rót đầy cốc và thêm chất tạo ngọt như kem pha cà phê hoặc đường."
+        },
+        {
+          "t": 119.0,
+          "en": "I remember that my parents always had different flavors of coffee creamer, like vanilla or hazelnut, and they would add a lot of this until their coffee was sweet. And oftentimes they would refill their mug and drink a second cup of coffee in the morning.",
+          "vi": "Tôi nhớ bố mẹ tôi lúc nào cũng có kem pha cà phê nhiều vị như vani hay hạt phỉ, và họ cho thật nhiều đến khi cà phê ngọt. Họ còn hay rót thêm và uống cốc thứ hai vào buổi sáng."
+        },
+        {
+          "t": 136.0,
+          "en": "However, I know that in many European countries, this isn't normal. In some of these countries, it's more common to drink espresso shots.",
+          "vi": "Nhưng tôi biết ở nhiều nước châu Âu thì không như vậy. Ở vài nước, người ta hay uống espresso hơn."
+        },
+        {
+          "t": 145.5,
+          "en": "These shots are really small compared to the coffee that many Americans drink. They're usually more concentrated too, so the flavor is much stronger.",
+          "vi": "Những ly này rất nhỏ so với cà phê nhiều người Mỹ uống. Chúng cũng thường đậm đặc hơn nên vị mạnh hơn nhiều."
+        },
+        {
+          "t": 155.0,
+          "en": "Honestly, I've only had one or two espresso shots in my whole life, so I don't have much experience with this.",
+          "vi": "Thật ra cả đời tôi mới uống espresso một hai lần, nên không có nhiều kinh nghiệm."
+        },
+        {
+          "t": 161.0,
+          "en": "I prefer drinking full cups of coffee, because I like to savor the drink. This means that I like to drink it slowly and enjoy it for a longer period of time.",
+          "vi": "Tôi thích uống cả cốc lớn hơn, vì tôi thích nhâm nhi. Nghĩa là tôi thích uống chậm và thưởng thức lâu hơn."
+        },
+        {
+          "t": 172.0,
+          "en": "How about you? Do you prefer drinking full cups of coffee, or do you like small espresso shots?",
+          "vi": "Còn bạn? Bạn thích uống cả cốc cà phê hay những ly espresso nhỏ?"
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "What do Americans usually add to their coffee?",
+          "options": [
+            "Sweeteners like coffee creamer or sugar",
+            "Milk only",
+            "Nothing",
+            "Salt"
+          ],
+          "answer": 0,
+          "explain": "\"They fill up their mug and add sweeteners like coffee creamer or sugar.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Which creamer flavors did his parents have?",
+          "options": [
+            "Chocolate and mint",
+            "Vanilla and hazelnut",
+            "Caramel and banana",
+            "Strawberry"
+          ],
+          "answer": 1,
+          "explain": "\"Different flavors of coffee creamer, like vanilla or hazelnut.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "How are espresso shots different from American coffee?",
+          "options": [
+            "They are always cold.",
+            "They have no caffeine.",
+            "They are bigger and sweeter.",
+            "They are much smaller and more concentrated, with a stronger flavor."
+          ],
+          "answer": 3,
+          "explain": "\"These shots are really small… They're usually more concentrated too, so the flavor is much stronger.\"",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "\"I like to savor the drink\" means he likes to…",
+          "options": [
+            "drink it slowly and enjoy it for a long time",
+            "drink it very quickly",
+            "share it with friends",
+            "make it himself"
+          ],
+          "answer": 0,
+          "explain": "Anh giải thích ngay sau: \"This means that I like to drink it slowly and enjoy it for a longer period of time.\"",
+          "clue": [
+            6
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Quán cà phê",
+      "start": 183.0,
+      "end": 262.0,
+      "summary": "Ở nhiều nước, quán cà phê không chỉ để uống cà phê. Có người mua mang đi, nhưng nhiều người ngồi quán để làm việc, gặp bạn, đọc sách hay thư giãn; quán thường có Wi-Fi tốt, nhạc hay, ghế thoải mái. Anh thích làm việc ở quán vì đổi không khí so với ở nhà, thấy có cảm hứng hơn khi có người xung quanh. Nơi anh sống, mọi người hay mang laptop đến quán làm việc.",
+      "lines": [
+        {
+          "t": 183.0,
+          "en": "Okay, let's talk a little bit about cafes. In many countries, cafes are for more than just coffee.",
+          "vi": "Hãy nói một chút về quán cà phê. Ở nhiều nước, quán cà phê không chỉ để uống cà phê."
+        },
+        {
+          "t": 189.0,
+          "en": "Sure, there are many people that just order their coffee to go, but a lot of people spend time at coffee shops to work, hang out with friends, read or just relax.",
+          "vi": "Tất nhiên nhiều người chỉ mua cà phê mang đi, nhưng nhiều người ngồi ở quán để làm việc, gặp bạn bè, đọc sách hay chỉ thư giãn."
+        },
+        {
+          "t": 200.0,
+          "en": "A lot of cafes have good Wi-Fi, nice music and comfortable seating.",
+          "vi": "Nhiều quán có Wi-Fi tốt, nhạc hay và chỗ ngồi thoải mái."
+        },
+        {
+          "t": 206.0,
+          "en": "Personally, I love working at cafes. It's a nice change from working here at my house. I feel a lot more inspired when I'm in a different environment and when I see other people around me.",
+          "vi": "Cá nhân tôi rất thích làm việc ở quán cà phê. Đó là sự thay đổi dễ chịu so với làm ở nhà. Tôi thấy có cảm hứng hơn nhiều khi ở môi trường khác và thấy người khác xung quanh."
+        },
+        {
+          "t": 218.0,
+          "en": "Where I live, it's common for people to bring their laptop to the cafe and work while they're drinking their coffee. And I think that coffee shops are also comfortable places to just relax and enjoy a nice drink.",
+          "vi": "Nơi tôi sống, mọi người hay mang laptop đến quán và làm việc trong lúc uống cà phê. Tôi nghĩ quán cà phê cũng là nơi dễ chịu để thư giãn và thưởng thức đồ uống ngon."
+        },
+        {
+          "t": 232.0,
+          "en": "Okay, that's all for today. Remember to download the Listening Time podcast and become a member at patreon.com/listeningtime. Also, subscribe to the channel, click on the bell and follow us on Instagram. I'll see you next time.",
+          "vi": "Hôm nay vậy thôi. Nhớ tải podcast Listening Time và đăng ký thành viên tại patreon.com/listeningtime. Đăng ký kênh, bấm chuông và theo dõi trên Instagram nhé. Hẹn gặp lại."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Besides drinking coffee, what do people do at coffee shops?",
+          "options": [
+            "Buy groceries",
+            "Sleep and cook",
+            "Watch movies",
+            "Work, hang out with friends, read or relax"
+          ],
+          "answer": 3,
+          "explain": "\"A lot of people spend time at coffee shops to work, hang out with friends, read or just relax.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What do a lot of cafes have?",
+          "options": [
+            "Free food",
+            "Loud TVs",
+            "Good Wi-Fi, nice music and comfortable seating",
+            "A swimming pool"
+          ],
+          "answer": 2,
+          "explain": "\"A lot of cafes have good Wi-Fi, nice music and comfortable seating.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why does he love working at cafes?",
+          "options": [
+            "The coffee is free.",
+            "His boss works there.",
+            "It's a change from home, and he feels more inspired around other people.",
+            "His house has no internet."
+          ],
+          "answer": 2,
+          "explain": "\"It's a nice change from working here at my house. I feel a lot more inspired when I'm in a different environment.\"",
+          "clue": [
+            3
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "\"Order their coffee to go\" means…",
+          "options": [
+            "order a very big coffee",
+            "buy it and take it away",
+            "drink it at the cafe",
+            "order it online"
+          ],
+          "answer": 1,
+          "explain": "\"To go\" = mang đi, trái với ngồi lại quán.",
+          "clue": [
+            1
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 145,
+    "rarePct": 5.9,
+    "avgSent": 13.8
+  }
+}

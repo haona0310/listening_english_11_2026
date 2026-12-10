@@ -1,0 +1,413 @@
+{
+  "id": "a2-seasons",
+  "topic": "doi-song",
+  "youtubeId": "GH7x5w7mtjE",
+  "title": "A2 English Listening Practice — Seasons",
+  "duration": "4:34",
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2",
+  "summary": {
+    "oneLine": "Bốn mùa: xuân mang lại sự sống, hè là mùa anh thích nhất, thu lá đổi màu ở Oregon, đông có thể khổ sở hoặc tuyệt vời.",
+    "overview": "Người nói đi qua bốn mùa. Mùa xuân là mùa của sự sống, nhưng chỉ đẹp ở một số vùng; anh thấy mùa xuân thật sự lần đầu ở Oregon, và thích nhất là ngày dài ra. Mùa hè là mùa anh yêu thích (nắng, ngày dài), dù trên 40 độ là quá nóng; trẻ con thích vì được nghỉ hè khoảng hai tháng rưỡi. Mùa thu (fall/autumn) ở Oregon lá chuyển đỏ, cam, vàng từ cuối tháng 9. Mùa đông lạnh và vất vả ở xứ lạnh, nhưng nơi anh sống thì ấm, không có tuyết.",
+    "points": [
+      {
+        "text": "Có 4 mùa; \"fall\" còn gọi là \"autumn\". Mùa xuân mang lại sự sống, đẹp nhất ở vùng phía bắc nước Mỹ; anh thích nhất là ngày dài ra.",
+        "seg": 1
+      },
+      {
+        "text": "Mùa hè là mùa anh thích nhất; trên 40°C thì quá nóng; trẻ con nghỉ hè khoảng 2,5 tháng.",
+        "seg": 2
+      },
+      {
+        "text": "Mùa thu ở Oregon lá đổi màu đỏ, cam, vàng. Mùa đông khổ sở hay tuyệt vời là tùy bạn là ai và ở đâu.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "fall / autumn",
+        "vi": "mùa thu"
+      },
+      {
+        "en": "bloom",
+        "vi": "nở hoa"
+      },
+      {
+        "en": "region",
+        "vi": "vùng"
+      },
+      {
+        "en": "landscape",
+        "vi": "phong cảnh"
+      },
+      {
+        "en": "daylight saving time",
+        "vi": "giờ mùa hè (vặn đồng hồ sớm 1 tiếng)"
+      },
+      {
+        "en": "summer break",
+        "vi": "kỳ nghỉ hè"
+      },
+      {
+        "en": "mild",
+        "vi": "ôn hòa, không quá lạnh"
+      },
+      {
+        "en": "miserable",
+        "vi": "khổ sở"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Bốn mùa và mùa xuân",
+      "start": 0,
+      "end": 93.0,
+      "summary": "Có bốn mùa: xuân, hạ, thu, đông; mùa thu trong tiếng Anh gọi là \"fall\" hoặc \"autumn\". Mùa xuân là mùa của sự sống, hoa nở, cây ra lá mới, nhưng chỉ thật sự đẹp ở một số vùng như phía bắc nước Mỹ. Anh thấy mùa xuân thật sự lần đầu khi sống ở Oregon. Điều anh thích nhất ở mùa xuân là ngày dài ra.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak. You ready?",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói. Sẵn sàng chưa?"
+        },
+        {
+          "t": 10.5,
+          "en": "So today I'm going to talk about the seasons. Of course, there are four main seasons that exist: spring, summer, fall and winter.",
+          "vi": "Hôm nay tôi sẽ nói về các mùa. Tất nhiên có bốn mùa chính: xuân, hạ, thu và đông."
+        },
+        {
+          "t": 19.0,
+          "en": "In English, the fall season is also called autumn, so you can hear some people say \"fall\" and other people say \"autumn\".",
+          "vi": "Trong tiếng Anh, mùa thu còn gọi là \"autumn\", nên bạn sẽ nghe có người nói \"fall\", có người nói \"autumn\"."
+        },
+        {
+          "t": 27.0,
+          "en": "Let's talk about some of the differences between the four seasons.",
+          "vi": "Hãy nói về những khác biệt giữa bốn mùa."
+        },
+        {
+          "t": 31.5,
+          "en": "Spring is universally known as the season that brings life. This is the time of year when the flowers bloom and the trees fill with new leaves.",
+          "vi": "Mùa xuân được biết đến khắp nơi là mùa mang lại sự sống. Đây là lúc hoa nở và cây cối phủ đầy lá non."
+        },
+        {
+          "t": 42.5,
+          "en": "In some regions, spring is a really beautiful season, but in other places spring isn't so exciting.",
+          "vi": "Ở một số vùng, mùa xuân rất đẹp, nhưng ở nơi khác thì mùa xuân chẳng có gì đặc biệt."
+        },
+        {
+          "t": 50.0,
+          "en": "For example, if you live in the northern regions of the US, spring is usually a really beautiful time of year, but if you live in other parts of the US, there isn't much difference between spring and the other seasons.",
+          "vi": "Ví dụ, nếu bạn sống ở vùng phía bắc nước Mỹ, mùa xuân thường rất đẹp; còn ở nơi khác thì mùa xuân chẳng khác mấy so với các mùa khác."
+        },
+        {
+          "t": 64.0,
+          "en": "When I lived in Oregon, I saw a real spring for the first time. The trees turned green, pink and purple, and the whole landscape looked different. But in the other cities where I've lived, this type of spring season doesn't exist.",
+          "vi": "Khi sống ở Oregon, lần đầu tôi thấy một mùa xuân thật sự. Cây chuyển sang xanh, hồng, tím, và cả phong cảnh trông khác hẳn. Nhưng ở những thành phố khác tôi từng sống thì không có kiểu mùa xuân này."
+        },
+        {
+          "t": 81.0,
+          "en": "Spring is also the season when the days get longer, because most countries start daylight saving time at the beginning of spring. This is my favorite thing about the season.",
+          "vi": "Mùa xuân cũng là lúc ngày dài ra, vì hầu hết các nước bắt đầu giờ mùa hè vào đầu xuân. Đây là điều tôi thích nhất ở mùa này."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "What is another English word for \"fall\"?",
+          "options": [
+            "Autumn",
+            "Season",
+            "Winter",
+            "Spring"
+          ],
+          "answer": 0,
+          "explain": "\"In English, the fall season is also called autumn.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "How is spring universally known?",
+          "options": [
+            "As the season for vacations",
+            "As the season that brings life",
+            "As the rainy season",
+            "As the coldest season"
+          ],
+          "answer": 1,
+          "explain": "\"Spring is universally known as the season that brings life.\" Hoa nở, cây ra lá mới.",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Where did he see a real spring for the first time?",
+          "options": [
+            "In Europe",
+            "In Mexico",
+            "In Oregon",
+            "In Southern California"
+          ],
+          "answer": 2,
+          "explain": "\"When I lived in Oregon, I saw a real spring for the first time.\"",
+          "clue": [
+            7
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What is his favorite thing about spring?",
+          "options": [
+            "The flowers",
+            "The days get longer",
+            "The rain",
+            "The holidays"
+          ],
+          "answer": 1,
+          "explain": "\"Spring is also the season when the days get longer… This is my favorite thing about the season.\"",
+          "clue": [
+            8
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Mùa hè, mùa anh thích nhất",
+      "start": 93.0,
+      "end": 148.0,
+      "summary": "Mùa hè là mùa anh thích nhất vì yêu nắng và ngày dài. Ở vài thành phố, nhiệt độ có thể lên 40–45 độ, trên 40 độ thì kể cả anh cũng thấy quá nóng. Trẻ con thích mùa hè vì được nghỉ hè: hồi nhỏ, tháng 6 là tháng cuối năm học nên ai cũng háo hức, và được nghỉ khoảng hai tháng rưỡi. Mùa hè cũng là mùa nhiều gia đình đi du lịch.",
+      "lines": [
+        {
+          "t": 93.0,
+          "en": "Okay, now let's talk about summer. This is my favorite season, because I love the sun and I love long days.",
+          "vi": "Giờ hãy nói về mùa hè. Đây là mùa tôi thích nhất, vì tôi yêu nắng và những ngày dài."
+        },
+        {
+          "t": 100.5,
+          "en": "Of course, in some places summer can be uncomfortable because of the heat. In certain cities, the temperature in the summer can be 40 or even 45 degrees Celsius.",
+          "vi": "Tất nhiên, ở vài nơi mùa hè có thể khó chịu vì nóng. Ở một số thành phố, nhiệt độ mùa hè có thể lên 40, thậm chí 45 độ C."
+        },
+        {
+          "t": 111.0,
+          "en": "This is too hot even for me. I can handle hot weather, but if it's hotter than 40 degrees, that's a little too much.",
+          "vi": "Như vậy là quá nóng, kể cả với tôi. Tôi chịu được trời nóng, nhưng trên 40 độ thì hơi quá."
+        },
+        {
+          "t": 119.0,
+          "en": "Summer is usually kids' favorite season too, because they have summer break, or summer vacation.",
+          "vi": "Mùa hè cũng thường là mùa trẻ con thích nhất, vì được nghỉ hè."
+        },
+        {
+          "t": 125.5,
+          "en": "When I was young, everyone would get so excited in June, because it was the last month of school. We would get about two and a half months of break, and it was great.",
+          "vi": "Hồi nhỏ, ai cũng háo hức vào tháng 6 vì đó là tháng cuối năm học. Chúng tôi được nghỉ khoảng hai tháng rưỡi, rất tuyệt."
+        },
+        {
+          "t": 136.5,
+          "en": "Summer is also the season when many people take family vacations and travel. In my opinion, summer is the best season of them all.",
+          "vi": "Mùa hè cũng là mùa nhiều người đi nghỉ cùng gia đình và du lịch. Theo tôi, mùa hè là mùa tuyệt nhất."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Why is summer his favorite season?",
+          "options": [
+            "He has a long vacation from work.",
+            "It is never too hot.",
+            "He loves swimming.",
+            "He loves the sun and long days."
+          ],
+          "answer": 3,
+          "explain": "\"This is my favorite season, because I love the sun and I love long days.\"",
+          "clue": [
+            0
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "When is the weather too hot for him?",
+          "options": [
+            "Hotter than 50 degrees",
+            "Hotter than 30 degrees",
+            "Hotter than 40 degrees",
+            "It is never too hot for him."
+          ],
+          "answer": 2,
+          "explain": "\"If it's hotter than 40 degrees, that's a little too much.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why did everyone get so excited in June when he was young?",
+          "options": [
+            "It was his birthday.",
+            "They went to Oregon.",
+            "It started to snow.",
+            "It was the last month of school."
+          ],
+          "answer": 3,
+          "explain": "\"Everyone would get so excited in June, because it was the last month of school.\"",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "How long was their summer break?",
+          "options": [
+            "About two and a half months",
+            "One month",
+            "About six months",
+            "About two weeks"
+          ],
+          "answer": 0,
+          "explain": "\"We would get about two and a half months of break.\"",
+          "clue": [
+            4
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Mùa thu đổi màu và mùa đông",
+      "start": 148.0,
+      "end": 262.0,
+      "summary": "Giống mùa xuân, có nơi không thật sự có mùa thu. Ở Oregon, từ cuối tháng 9 lá chuyển sang đỏ, cam, vàng rồi rụng đầy đường, đi đâu cũng nghe lá giòn dưới chân. Mùa đông với nhiều người là tệ nhất vì lạnh, và ở xứ lạnh nó kéo dài, mang lại nhiều vất vả. Nơi anh sống (Nam California, Mexico) mùa đông ôn hòa, không có tuyết. Mùa đông có tuyết cũng đẹp và có trò trượt tuyết.",
+      "lines": [
+        {
+          "t": 148.0,
+          "en": "Okay, now let's talk about fall, or autumn. Fall is similar to spring in that some places don't really have this season.",
+          "vi": "Giờ nói về mùa thu. Mùa thu giống mùa xuân ở chỗ có nơi không thật sự có mùa này."
+        },
+        {
+          "t": 155.5,
+          "en": "But if you go to a region that does have this season, you'll see some amazing colors. For example, when I lived in Oregon, fall was a distinct season.",
+          "vi": "Nhưng nếu đến vùng có mùa thu, bạn sẽ thấy những sắc màu tuyệt đẹp. Ví dụ, khi tôi sống ở Oregon, mùa thu rất rõ rệt."
+        },
+        {
+          "t": 165.0,
+          "en": "Around the end of September, the leaves on the trees would change color and become red, orange and yellow.",
+          "vi": "Khoảng cuối tháng 9, lá cây đổi màu, chuyển sang đỏ, cam và vàng."
+        },
+        {
+          "t": 172.5,
+          "en": "If you've never seen this before, I recommend that you take a trip to a region that has this season. It's such a cool experience to see the colors.",
+          "vi": "Nếu bạn chưa từng thấy cảnh này, tôi khuyên bạn đi một chuyến đến vùng có mùa thu. Được ngắm những sắc màu ấy thật tuyệt."
+        },
+        {
+          "t": 181.0,
+          "en": "And of course, leaves fall down from the trees, so there are leaves everywhere on the ground. That means that when you walk, there are always leaves crunching under your feet. But in most of the cities where I've lived, there is no real fall season.",
+          "vi": "Và tất nhiên lá rụng khỏi cây nên khắp mặt đất toàn lá. Đi đâu cũng nghe lá giòn rạo rạo dưới chân. Nhưng ở hầu hết các thành phố tôi từng sống thì không có mùa thu thật sự."
+        },
+        {
+          "t": 197.0,
+          "en": "All right, lastly, let's talk about winter. For many people, this is the worst season, because it's really cold.",
+          "vi": "Cuối cùng là mùa đông. Với nhiều người đây là mùa tệ nhất vì rất lạnh."
+        },
+        {
+          "t": 205.0,
+          "en": "If you live in a cold country, winter lasts for a really long time. This brings a lot of problems and hard work.",
+          "vi": "Nếu sống ở xứ lạnh, mùa đông kéo dài rất lâu, mang lại nhiều phiền toái và vất vả."
+        },
+        {
+          "t": 213.0,
+          "en": "In the cities where I've lived, though, winter is mild. In Southern California and Mexico, the temperature doesn't get very low, and it doesn't snow. So I've never experienced a true winter before, and I'm okay with that.",
+          "vi": "Nhưng ở những thành phố tôi sống, mùa đông ôn hòa. Ở Nam California và Mexico, nhiệt độ không xuống thấp lắm và không có tuyết. Nên tôi chưa từng trải qua một mùa đông thật sự, và tôi thấy vậy cũng được."
+        },
+        {
+          "t": 233.0,
+          "en": "I think winter can also be beautiful if there's snow, and there are plenty of fun winter activities that you can only do in the snow, like skiing and snowboarding.",
+          "vi": "Tôi nghĩ mùa đông cũng có thể đẹp nếu có tuyết, và có nhiều hoạt động vui chỉ làm được trên tuyết như trượt tuyết bằng ván hay bằng ván đơn."
+        },
+        {
+          "t": 244.0,
+          "en": "So winter can be either miserable or great, depending on who you are and where you are.",
+          "vi": "Vậy nên mùa đông có thể khổ sở hoặc tuyệt vời, tùy bạn là ai và bạn ở đâu."
+        },
+        {
+          "t": 250.5,
+          "en": "Okay, that's all for today. Leave a comment and tell me what your favorite season is. I'll see you next time.",
+          "vi": "Hôm nay vậy thôi. Hãy bình luận mùa bạn thích nhất. Hẹn gặp lại."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "When did the leaves start to change color in Oregon?",
+          "options": [
+            "In March",
+            "In December",
+            "Around the end of September",
+            "In early June"
+          ],
+          "answer": 2,
+          "explain": "\"Around the end of September, the leaves on the trees would change color.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What colors did the leaves become?",
+          "options": [
+            "Blue and green",
+            "Red, orange and yellow",
+            "White and gray",
+            "Green, pink and purple"
+          ],
+          "answer": 1,
+          "explain": "\"Become red, orange and yellow.\" Xanh, hồng, tím là màu cây vào mùa xuân ở đoạn 1.",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What is winter like where he has lived?",
+          "options": [
+            "Very rainy",
+            "Long and dark",
+            "Very cold with a lot of snow",
+            "Mild — not very cold and no snow"
+          ],
+          "answer": 3,
+          "explain": "\"In Southern California and Mexico, the temperature doesn't get very low, and it doesn't snow.\"",
+          "clue": [
+            7
+          ]
+        },
+        {
+          "type": "Ý chính",
+          "q": "What is his conclusion about winter?",
+          "options": [
+            "It can be miserable or great, depending on who and where you are.",
+            "Winter is always the worst season.",
+            "Winter is only good for skiing.",
+            "Everyone loves winter."
+          ],
+          "answer": 0,
+          "explain": "\"Winter can be either miserable or great, depending on who you are and where you are.\"",
+          "clue": [
+            9
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 155,
+    "rarePct": 2.2,
+    "avgSent": 13.8
+  }
+}

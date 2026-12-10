@@ -1,0 +1,364 @@
+{
+  "id": "a2-names",
+  "topic": "doi-song",
+  "youtubeId": "_Y4NVXuPAfc",
+  "title": "A2 English Listening Practice — Names",
+  "duration": "4:19",
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2",
+  "summary": {
+    "oneLine": "Cách đặt tên ở Mỹ và Mexico, và biệt danh (Robert là Bob, William là Bill).",
+    "overview": "Người Mỹ thường có ba tên: tên, tên đệm và họ; khi cưới, vợ thường lấy họ chồng, con theo họ bố. Ở Mỹ có vô số tên: tên truyền thống, tên từ Kinh Thánh, tên từ ngôn ngữ khác hoặc do bố mẹ tự nghĩ ra. Ở Mexico (nơi người nói sống), người ta có hai họ: họ bố và họ mẹ; vợ không đổi họ khi cưới, con lấy họ đầu của bố và họ đầu của mẹ. Cuối cùng là biệt danh: có biệt danh gắn sẵn với tên (Robert là Bob, Matthew là Matt, William là Bill), và gọi ai bằng biệt danh thường cho thấy hai người thân thiết.",
+    "points": [
+      {
+        "text": "Mỹ: tên, tên đệm, họ; vợ lấy họ chồng, con theo họ bố; nhiều tên truyền thống lẫn tự sáng tạo.",
+        "seg": 1
+      },
+      {
+        "text": "Mexico: hai họ (bố và mẹ); vợ giữ nguyên họ; con lấy họ đầu của bố và họ đầu của mẹ.",
+        "seg": 2
+      },
+      {
+        "text": "Biệt danh: Robert là Bob, Matthew là Matt, William là Bill; gọi biệt danh thể hiện sự thân thiết.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "first / middle / last name",
+        "vi": "tên / tên đệm / họ"
+      },
+      {
+        "en": "naming custom",
+        "vi": "phong tục đặt tên"
+      },
+      {
+        "en": "traditional",
+        "vi": "truyền thống"
+      },
+      {
+        "en": "biblical",
+        "vi": "thuộc Kinh Thánh"
+      },
+      {
+        "en": "invent",
+        "vi": "sáng tạo ra"
+      },
+      {
+        "en": "keep",
+        "vi": "giữ lại"
+      },
+      {
+        "en": "nickname",
+        "vi": "biệt danh"
+      },
+      {
+        "en": "close with",
+        "vi": "thân thiết với"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Tên người ở Mỹ",
+      "start": 0,
+      "end": 104.5,
+      "summary": "Tên là chủ đề thú vị khi nói với người nước khác, vì mỗi nơi có phong tục riêng. Người Mỹ thường có ba tên: tên, tên đệm và họ. Khi cưới, vợ thường lấy họ chồng, và con lấy họ bố. Ở Mỹ có vô số tên: tên truyền thống dùng hàng thế kỷ, tên từ Kinh Thánh, và cả tên không truyền thống, lấy từ ngôn ngữ khác, biến thể từ tên có sẵn, hoặc do bố mẹ tự nghĩ ra.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak.",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói."
+        },
+        {
+          "t": 7.5,
+          "en": "Before we start, remember to download the Listening Time podcast. And if you want my specialized training to help you understand native speakers, then become a Listening Time member. And if you want my advanced podcast episodes, then become a Listening Time family member.",
+          "vi": "Trước khi bắt đầu, nhớ tải podcast Listening Time. Nếu muốn bài luyện chuyên sâu giúp hiểu người bản xứ, hãy trở thành thành viên Listening Time. Nếu muốn các tập podcast nâng cao, hãy trở thành thành viên gia đình Listening Time."
+        },
+        {
+          "t": 24.0,
+          "en": "Okay, today we're going to talk about names. This is a fun topic to talk about, especially with people from different countries. There are many different types of naming customs around the world.",
+          "vi": "Hôm nay chúng ta sẽ nói về tên. Đây là chủ đề vui, nhất là khi nói với người từ các nước khác. Trên thế giới có rất nhiều phong tục đặt tên khác nhau."
+        },
+        {
+          "t": 38.0,
+          "en": "So let's talk a little bit about names in the US. Americans usually have three names, which we call the first name, middle name and last name.",
+          "vi": "Hãy nói một chút về tên ở Mỹ. Người Mỹ thường có ba tên, gọi là tên, tên đệm và họ."
+        },
+        {
+          "t": 47.0,
+          "en": "When people get married, the wife usually takes her husband's last name. And then, if they have kids, their children take the father's last name.",
+          "vi": "Khi kết hôn, người vợ thường lấy họ của chồng. Nếu có con, con cái lấy họ của bố."
+        },
+        {
+          "t": 57.5,
+          "en": "One thing that I want to note is that there are tons and tons of different names in the US. Obviously every country has a wide variety of names, but it seems like in the US there are even more names.",
+          "vi": "Một điều tôi muốn nói là ở Mỹ có vô vàn tên khác nhau. Tất nhiên nước nào cũng có nhiều tên, nhưng có vẻ ở Mỹ còn nhiều hơn."
+        },
+        {
+          "t": 72.5,
+          "en": "Of course, there are many traditional names that have been used in English for many centuries, and there are many biblical names that people give their children.",
+          "vi": "Tất nhiên có nhiều tên truyền thống được dùng trong tiếng Anh hàng thế kỷ, và nhiều tên trong Kinh Thánh mà người ta đặt cho con."
+        },
+        {
+          "t": 83.0,
+          "en": "But there are also many non-traditional names that people give their children. These names might come from other languages, or they might be variations of existing names, or they might be names that the parents invented. Parents can get very creative with children's names nowadays.",
+          "vi": "Nhưng cũng có nhiều tên không truyền thống. Chúng có thể đến từ ngôn ngữ khác, là biến thể của tên có sẵn, hoặc do bố mẹ tự nghĩ ra. Ngày nay bố mẹ có thể rất sáng tạo khi đặt tên cho con."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "How many names do Americans usually have?",
+          "options": [
+            "Four",
+            "Two",
+            "Three: first, middle and last name",
+            "One"
+          ],
+          "answer": 2,
+          "explain": "\"Americans usually have three names, which we call the first name, middle name and last name.\"",
+          "clue": [
+            3
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "In the US, what does the wife usually do when she gets married?",
+          "options": [
+            "She uses her mother's name.",
+            "She takes her husband's last name.",
+            "She keeps her own last name.",
+            "She gets a new first name."
+          ],
+          "answer": 1,
+          "explain": "\"The wife usually takes her husband's last name.\" Ở Mexico thì khác, xem đoạn 2.",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Where can non-traditional names come from?",
+          "options": [
+            "Only from famous people",
+            "The government chooses them",
+            "Only from the Bible",
+            "Other languages, variations of existing names, or names the parents invented"
+          ],
+          "answer": 3,
+          "explain": "\"These names might come from other languages… variations of existing names… names that the parents invented.\"",
+          "clue": [
+            7
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Tên người ở Mexico",
+      "start": 104.5,
+      "end": 163.0,
+      "summary": "Ở Mexico, nơi người nói sống, người ta có tên và tên đệm như ở Mỹ, nhưng có hai họ: họ thứ nhất là họ bố, họ thứ hai là họ mẹ, nên tên người Mexico thường dài hơn. Khi cưới, vợ không đổi họ mà giữ cả hai họ. Con cái lấy họ đầu của bố và họ đầu của mẹ làm hai họ của mình. Phong tục đặt tên ở hai nước khác nhau khá nhiều, và ở nước khác có thể còn khác hẳn.",
+      "lines": [
+        {
+          "t": 104.5,
+          "en": "Let me talk a little bit about naming customs in Mexico, where I live. Here, people have a first and a middle name like in the US, but they have two last names.",
+          "vi": "Giờ tôi nói về phong tục đặt tên ở Mexico, nơi tôi sống. Ở đây người ta có tên và tên đệm như ở Mỹ, nhưng có hai họ."
+        },
+        {
+          "t": 113.5,
+          "en": "Their first last name is their father's last name, and their second last name is their mother's last name. So in general, Mexican names are longer than American names or names in other countries.",
+          "vi": "Họ thứ nhất là họ của bố, họ thứ hai là họ của mẹ. Nên nhìn chung tên người Mexico dài hơn tên người Mỹ hay người ở các nước khác."
+        },
+        {
+          "t": 126.0,
+          "en": "When people get married in Mexico, the wife doesn't change her last name like in the US. She keeps both of her last names.",
+          "vi": "Khi cưới ở Mexico, người vợ không đổi họ như ở Mỹ. Cô ấy giữ cả hai họ của mình."
+        },
+        {
+          "t": 134.5,
+          "en": "And then, if they have children, their children take their father's first last name and their mother's first last name. These two names become their two last names.",
+          "vi": "Nếu có con, con cái lấy họ thứ nhất của bố và họ thứ nhất của mẹ. Hai họ này thành hai họ của con."
+        },
+        {
+          "t": 144.0,
+          "en": "So as you can see, the naming customs are pretty different in these two countries. And in other countries around the world, the naming customs might be completely different from Mexico or the US.",
+          "vi": "Như bạn thấy, phong tục đặt tên ở hai nước này khá khác nhau. Và ở các nước khác trên thế giới, phong tục có thể hoàn toàn khác Mexico hay Mỹ."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "Where does the speaker live?",
+          "options": [
+            "In Mexico",
+            "In the US",
+            "In Spain",
+            "In Canada"
+          ],
+          "answer": 0,
+          "explain": "\"Naming customs in Mexico, where I live.\"",
+          "clue": [
+            0
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "In Mexico, what is a person's second last name?",
+          "options": [
+            "Their grandfather's name",
+            "Their mother's last name",
+            "Their nickname",
+            "Their father's last name"
+          ],
+          "answer": 1,
+          "explain": "\"Their first last name is their father's last name, and their second last name is their mother's last name.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What happens to a woman's last names when she gets married in Mexico?",
+          "options": [
+            "She keeps both of her last names.",
+            "She chooses a new name.",
+            "She drops her mother's last name.",
+            "She takes her husband's last name."
+          ],
+          "answer": 0,
+          "explain": "\"The wife doesn't change her last name like in the US. She keeps both of her last names.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why are Mexican names generally longer than American names?",
+          "options": [
+            "They add their city's name.",
+            "They have two last names.",
+            "They use nicknames.",
+            "They have three first names."
+          ],
+          "answer": 1,
+          "explain": "Người Mexico có hai họ (họ bố và họ mẹ), \"so in general, Mexican names are longer\".",
+          "clue": [
+            0,
+            1
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Biệt danh",
+      "start": 163.0,
+      "end": 252.0,
+      "summary": "Biệt danh là tên người khác gọi mình nhưng không phải tên thật. Một số tên có biệt danh đi kèm sẵn: Robert là Bob, Matthew là Matt, William là Bill. Ngoài ra nhiều người đặt biệt danh riêng cho bạn bè, người thân. Khi ai đó gọi bạn bằng biệt danh, đó thường là dấu hiệu họ thân thiết, thoải mái với bạn, và điều này đúng ở hầu hết các nước. Hồi nhỏ anh cũng có vài biệt danh.",
+      "lines": [
+        {
+          "t": 163.0,
+          "en": "Now let's talk a little bit about nicknames. These are names that people call other people that aren't their real names.",
+          "vi": "Giờ hãy nói về biệt danh. Đây là những cái tên người ta gọi nhau, không phải tên thật."
+        },
+        {
+          "t": 170.5,
+          "en": "There are certain names in different languages that have an accompanying nickname. For example, in English, people named Robert might be called Bob sometimes, people named Matthew might be called Matt, and people named William might be called Bill.",
+          "vi": "Trong các ngôn ngữ có một số tên đi kèm biệt danh. Ví dụ trong tiếng Anh, người tên Robert đôi khi được gọi là Bob, Matthew được gọi là Matt, và William được gọi là Bill."
+        },
+        {
+          "t": 188.0,
+          "en": "These are nicknames that are automatically associated with these names. However, many people give more personal nicknames to their friends or family members.",
+          "vi": "Đây là những biệt danh tự động gắn với các tên đó. Tuy nhiên, nhiều người còn đặt biệt danh riêng cho bạn bè hoặc người thân."
+        },
+        {
+          "t": 197.5,
+          "en": "And when people call you by your nickname, it's often a sign that these people are close with you. They feel more comfortable with you, and so they feel like they can call you by your nickname. I think this is the case in most countries.",
+          "vi": "Khi ai đó gọi bạn bằng biệt danh, đó thường là dấu hiệu họ thân với bạn. Họ thấy thoải mái hơn với bạn nên cảm thấy có thể gọi bạn bằng biệt danh. Tôi nghĩ ở hầu hết các nước đều vậy."
+        },
+        {
+          "t": 212.5,
+          "en": "I had a couple different nicknames when I was young, and I called some of my friends by their nicknames. How about you? Do you have a nickname?",
+          "vi": "Hồi nhỏ tôi có vài biệt danh, và tôi cũng gọi vài người bạn bằng biệt danh. Còn bạn? Bạn có biệt danh không?"
+        },
+        {
+          "t": 222.0,
+          "en": "Okay, that's all for today. Remember to download the Listening Time podcast and become a member at patreon.com/listeningtime. Also, subscribe to the channel, click on the bell and follow us on Instagram. I'll see you next time.",
+          "vi": "Hôm nay vậy thôi. Nhớ tải podcast Listening Time và đăng ký thành viên tại patreon.com/listeningtime. Đăng ký kênh, bấm chuông và theo dõi trên Instagram nhé. Hẹn gặp lại."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "What is a \"nickname\"?",
+          "options": [
+            "Your middle name",
+            "Your last name",
+            "A name people call you that isn't your real name",
+            "A name in another language"
+          ],
+          "answer": 2,
+          "explain": "\"These are names that people call other people that aren't their real names.\"",
+          "clue": [
+            0
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "In English, what nickname might someone named William have?",
+          "options": [
+            "Bill",
+            "Will or Bob",
+            "Robbie",
+            "Matt"
+          ],
+          "answer": 0,
+          "explain": "\"People named William might be called Bill.\" Bob là của Robert, Matt là của Matthew.",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "What does it often mean when people call you by your nickname?",
+          "options": [
+            "They don't remember your real name.",
+            "They don't know you well.",
+            "They are close with you and feel comfortable with you.",
+            "They are angry with you."
+          ],
+          "answer": 2,
+          "explain": "\"It's often a sign that these people are close with you. They feel more comfortable with you.\"",
+          "clue": [
+            3
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Did the speaker have nicknames when he was young?",
+          "options": [
+            "He doesn't remember",
+            "No, never",
+            "Only one, Bob",
+            "Yes, a couple of different nicknames"
+          ],
+          "answer": 3,
+          "explain": "\"I had a couple different nicknames when I was young.\"",
+          "clue": [
+            4
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 147,
+    "rarePct": 3.7,
+    "avgSent": 13.7
+  }
+}

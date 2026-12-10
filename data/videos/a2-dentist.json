@@ -1,0 +1,374 @@
+{
+  "id": "a2-dentist",
+  "topic": "doi-song",
+  "youtubeId": "irGnL5nzR0Y",
+  "title": "A2 English Listening Practice — Dentist",
+  "duration": "4:22",
+  "levelOverride": "A",
+  "levelNote": "Kênh Listening Time gắn nhãn A2",
+  "summary": {
+    "oneLine": "Đi khám răng: cạo cao răng, chảy máu nướu, sâu răng, chỉ nha khoa, niềng răng và chi phí ở Mỹ so với Mexico.",
+    "overview": "Người nói không thích đi nha sĩ nhưng thấy chủ đề này quan trọng. Ở Mỹ, người ta khám răng định kỳ 1–3 lần một năm: nha sĩ cạo mảng bám, làm sạch, dùng chỉ nha khoa và kiểm tra sâu răng. Hồi nhỏ anh bị chảy máu nướu và có 3 lỗ sâu; giờ anh đánh răng và dùng chỉ nha khoa hai lần một ngày. Anh niềng răng từ 21 đến 23 tuổi và rất ghét. Ở Mỹ chữa răng rất đắt nếu không có bảo hiểm, còn ở Mexico thì rẻ hơn nhiều.",
+    "points": [
+      {
+        "text": "Ở Mỹ khám răng định kỳ 1–3 lần/năm; nha sĩ cạo mảng bám (plaque), anh thấy khó chịu nhưng cần thiết.",
+        "seg": 1
+      },
+      {
+        "text": "Nướu chảy máu khi không khỏe; hồi nhỏ anh có 3 lỗ sâu; giờ đánh răng và dùng chỉ nha khoa 2 lần/ngày thành thói quen.",
+        "seg": 2
+      },
+      {
+        "text": "Niềng răng từ 21 đến 23 tuổi. Ở Mỹ chữa răng đắt nếu không có bảo hiểm; ở Mexico rẻ hơn nhiều.",
+        "seg": 3
+      }
+    ],
+    "vocab": [
+      {
+        "en": "checkup",
+        "vi": "khám định kỳ"
+      },
+      {
+        "en": "plaque",
+        "vi": "mảng bám, cao răng"
+      },
+      {
+        "en": "gums",
+        "vi": "nướu, lợi"
+      },
+      {
+        "en": "floss",
+        "vi": "dùng chỉ nha khoa"
+      },
+      {
+        "en": "cavity",
+        "vi": "lỗ sâu răng"
+      },
+      {
+        "en": "braces",
+        "vi": "niềng răng"
+      },
+      {
+        "en": "orthodontist",
+        "vi": "bác sĩ chỉnh nha"
+      },
+      {
+        "en": "dental insurance",
+        "vi": "bảo hiểm nha khoa"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "title": "Khám răng định kỳ và mảng bám",
+      "start": 0,
+      "end": 79.0,
+      "summary": "Anh không thích đi nha sĩ nhưng thấy chủ đề này quan trọng. Ở Mỹ, đi nha sĩ là chuyện bình thường, nhiều người khám định kỳ 1–3 lần mỗi năm. Khi khám, nha sĩ làm sạch răng và kiểm tra vấn đề lớn. Anh ghét lúc họ dùng dụng cụ cạo mảng bám (plaque, thứ hình thành do ăn đồ ngọt), thấy khó chịu nhưng biết là cần thiết.",
+      "lines": [
+        {
+          "t": 0.0,
+          "en": "Hey everybody, welcome to this A2 English listening practice video. You can use this video to practice your listening and comprehension as I speak. Before we start, remember to subscribe to the channel, click on the bell and follow us on Instagram. You ready?",
+          "vi": "Chào mọi người, chào mừng đến với video luyện nghe tiếng Anh A2. Bạn có thể dùng video này để luyện nghe và hiểu khi tôi nói. Trước khi bắt đầu, nhớ đăng ký kênh, bấm chuông và theo dõi trên Instagram nhé. Sẵn sàng chưa?"
+        },
+        {
+          "t": 17.5,
+          "en": "So today I'm going to talk about dentist appointments. Personally, I don't like this topic at all, because I don't like going to the dentist. But it's a pretty important topic, so why don't we talk about it?",
+          "vi": "Hôm nay tôi sẽ nói về những lần đi khám răng. Cá nhân tôi chẳng thích chủ đề này chút nào vì tôi không thích đi nha sĩ. Nhưng đây là chủ đề khá quan trọng, nên mình nói về nó nhé."
+        },
+        {
+          "t": 33.0,
+          "en": "In the US, going to the dentist is a normal part of people's lives. Many people go to the dentist once, twice or three times a year for routine checkups.",
+          "vi": "Ở Mỹ, đi nha sĩ là chuyện bình thường trong cuộc sống. Nhiều người đi nha sĩ một, hai hoặc ba lần mỗi năm để khám định kỳ."
+        },
+        {
+          "t": 45.0,
+          "en": "During a normal checkup, the dentist cleans your teeth and checks to see if you have any major problems.",
+          "vi": "Trong một lần khám bình thường, nha sĩ làm sạch răng và kiểm tra xem bạn có vấn đề gì lớn không."
+        },
+        {
+          "t": 52.0,
+          "en": "I hate the way that dentists clean teeth, because for me it feels really uncomfortable. First, they use a tool to scrape off all the plaque.",
+          "vi": "Tôi ghét cách nha sĩ làm sạch răng vì tôi thấy rất khó chịu. Đầu tiên họ dùng dụng cụ cạo hết mảng bám."
+        },
+        {
+          "t": 62.0,
+          "en": "Plaque is the stuff that forms on your teeth from eating things such as sugar. It's not good to have a lot of plaque, so the dentist removes it during your checkup.",
+          "vi": "Mảng bám là thứ hình thành trên răng do ăn những thứ như đường. Có nhiều mảng bám không tốt, nên nha sĩ loại bỏ nó khi khám."
+        },
+        {
+          "t": 73.0,
+          "en": "I think it's uncomfortable when they do this, but I know it's necessary.",
+          "vi": "Tôi thấy khó chịu khi họ làm vậy, nhưng tôi biết là cần thiết."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "How often do many people in the US go to the dentist?",
+          "options": [
+            "Every month",
+            "Once, twice or three times a year",
+            "Only when they have pain",
+            "Once every five years"
+          ],
+          "answer": 1,
+          "explain": "\"Many people go to the dentist once, twice or three times a year for routine checkups.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "What does the dentist do during a normal checkup?",
+          "options": [
+            "Cleans your teeth and checks for major problems",
+            "Takes out a tooth",
+            "Sells you a toothbrush",
+            "Gives you braces"
+          ],
+          "answer": 0,
+          "explain": "\"The dentist cleans your teeth and checks to see if you have any major problems.\"",
+          "clue": [
+            3
+          ]
+        },
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "What is \"plaque\"?",
+          "options": [
+            "A kind of toothpaste",
+            "The stuff that forms on your teeth from eating things like sugar",
+            "A type of candy",
+            "A dentist's tool"
+          ],
+          "answer": 1,
+          "explain": "\"Plaque is the stuff that forms on your teeth from eating things such as sugar.\"",
+          "clue": [
+            5
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "Nướu, sâu răng và thói quen dùng chỉ nha khoa",
+      "start": 79.0,
+      "end": 162.0,
+      "summary": "Nha sĩ có khi phải cạo mảng bám quanh nướu (phần màu hồng trên và dưới răng); nướu không khỏe sẽ chảy máu, như anh hồi nhỏ. Sau đó họ đánh răng, dùng chỉ nha khoa rồi kiểm tra sâu răng. Trẻ con hay sâu răng vì ăn nhiều đường và đánh răng không kỹ; anh từng có 3 lỗ sâu. Giờ anh đánh răng và dùng chỉ nha khoa hai lần mỗi ngày. Ở Mỹ nhiều người không dùng chỉ nha khoa; hồi nhỏ anh cũng ít dùng, nhưng giờ đã thành thói quen.",
+      "lines": [
+        {
+          "t": 79.0,
+          "en": "Sometimes the dentist needs to remove plaque from around your gums. Your gums are the pink parts above and below your teeth.",
+          "vi": "Đôi khi nha sĩ phải cạo mảng bám quanh nướu. Nướu là phần màu hồng ở trên và dưới răng."
+        },
+        {
+          "t": 87.0,
+          "en": "If your gums are unhealthy, they can bleed when the dentist cleans your mouth. When I was younger, my gums would always bleed during my dentist appointments.",
+          "vi": "Nếu nướu không khỏe, chúng có thể chảy máu khi nha sĩ làm sạch. Hồi nhỏ, lần nào đi nha sĩ nướu tôi cũng chảy máu."
+        },
+        {
+          "t": 101.0,
+          "en": "So after the dentist removes your plaque, they usually brush and floss your teeth. Then they check for cavities.",
+          "vi": "Sau khi cạo mảng bám, nha sĩ thường chải răng và dùng chỉ nha khoa cho bạn, rồi kiểm tra sâu răng."
+        },
+        {
+          "t": 108.5,
+          "en": "If you don't take good care of your teeth, it's easy to develop cavities. Children often get a lot of cavities, because they eat a lot of sugar and they don't clean their teeth well.",
+          "vi": "Nếu không chăm sóc răng tốt thì rất dễ sâu răng. Trẻ con thường bị sâu răng nhiều vì ăn nhiều đường và không vệ sinh răng kỹ."
+        },
+        {
+          "t": 120.0,
+          "en": "I had three cavities when I was younger, but now I take better care of my teeth. I hope I don't get any more cavities in the future.",
+          "vi": "Hồi nhỏ tôi có ba lỗ sâu, nhưng giờ tôi chăm sóc răng tốt hơn. Mong là sau này không bị sâu nữa."
+        },
+        {
+          "t": 130.0,
+          "en": "Nowadays I usually brush my teeth twice a day, and I floss twice a day too.",
+          "vi": "Bây giờ tôi thường đánh răng hai lần một ngày và dùng chỉ nha khoa hai lần một ngày."
+        },
+        {
+          "t": 137.5,
+          "en": "In the US, it's normal for people to brush their teeth in the morning and at night, but many people don't floss.",
+          "vi": "Ở Mỹ, người ta thường đánh răng buổi sáng và buổi tối, nhưng nhiều người không dùng chỉ nha khoa."
+        },
+        {
+          "t": 146.0,
+          "en": "I rarely flossed when I was younger, and it was the same for most of my friends. But now it feels really weird if I don't floss, because I've developed the habit. How about you? How often do you brush and floss your teeth?",
+          "vi": "Hồi nhỏ tôi hiếm khi dùng chỉ nha khoa, bạn bè tôi cũng vậy. Nhưng giờ không dùng thì thấy rất lạ, vì đã thành thói quen. Còn bạn? Bạn đánh răng và dùng chỉ nha khoa bao lâu một lần?"
+        }
+      ],
+      "questions": [
+        {
+          "type": "Từ trong ngữ cảnh",
+          "q": "What are \"gums\"?",
+          "options": [
+            "Something you chew",
+            "Small holes in your teeth",
+            "The pink parts above and below your teeth",
+            "Metal on your teeth"
+          ],
+          "answer": 2,
+          "explain": "\"Your gums are the pink parts above and below your teeth.\"",
+          "clue": [
+            0
+          ]
+        },
+        {
+          "type": "Suy luận",
+          "q": "Why do children often get a lot of cavities?",
+          "options": [
+            "They have braces.",
+            "They eat a lot of sugar and don't clean their teeth well.",
+            "They floss too much.",
+            "They go to the dentist too often."
+          ],
+          "answer": 1,
+          "explain": "\"Because they eat a lot of sugar and they don't clean their teeth well.\"",
+          "clue": [
+            3
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "How many cavities did he have when he was younger?",
+          "options": [
+            "Three",
+            "None",
+            "Ten",
+            "Five"
+          ],
+          "answer": 0,
+          "explain": "\"I had three cavities when I was younger.\"",
+          "clue": [
+            4
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Why does it feel weird now if he doesn't floss?",
+          "options": [
+            "His gums bleed.",
+            "He has braces.",
+            "He has developed the habit.",
+            "His dentist told him to."
+          ],
+          "answer": 2,
+          "explain": "\"Now it feels really weird if I don't floss, because I've developed the habit.\"",
+          "clue": [
+            7
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "Niềng răng và chi phí nha khoa",
+      "start": 162.0,
+      "end": 255.0,
+      "summary": "Người ta cũng đến nha sĩ hoặc bác sĩ chỉnh nha để niềng răng. Anh niềng từ 21 đến 23 tuổi và rất ghét: trông xấu, khó vệ sinh, nhất là dùng chỉ nha khoa. Ở Mỹ, nhiều người có bảo hiểm nha khoa trả phần lớn chi phí, không có bảo hiểm thì rất đắt. Ở Mexico rẻ và dễ hơn nhiều, có lẽ không cần bảo hiểm. Nhìn chung chăm sóc răng ở Mỹ đắt hơn nhiều.",
+      "lines": [
+        {
+          "t": 162.0,
+          "en": "So, another reason why people go to the dentist or orthodontist is for braces. I got braces when I was 21, and I had them until I was 23.",
+          "vi": "Một lý do khác để đi nha sĩ hoặc bác sĩ chỉnh nha là niềng răng. Tôi niềng răng năm 21 tuổi và đeo đến năm 23 tuổi."
+        },
+        {
+          "t": 174.0,
+          "en": "I really hated having braces. They looked horrible, and they made it really hard to clean my teeth. I remember how much I hated flossing when I had braces. I'm glad I don't have them anymore.",
+          "vi": "Tôi rất ghét đeo niềng. Trông thật xấu, và rất khó vệ sinh răng. Tôi nhớ mình ghét dùng chỉ nha khoa lúc đeo niềng đến mức nào. Mừng là giờ không còn đeo nữa."
+        },
+        {
+          "t": 187.0,
+          "en": "Lastly, let's talk about the price of going to the dentist or orthodontist. In the US, many people have dental insurance, which covers most of the cost. But if you don't have insurance, it can be really expensive.",
+          "vi": "Cuối cùng, hãy nói về chi phí đi nha sĩ hay chỉnh nha. Ở Mỹ, nhiều người có bảo hiểm nha khoa chi trả phần lớn chi phí. Nhưng không có bảo hiểm thì có thể rất đắt."
+        },
+        {
+          "t": 202.0,
+          "en": "In other countries it's much cheaper. For example, in Mexico it's cheap and easy to see a dentist or get braces. You probably don't need insurance, because the price usually isn't that high.",
+          "vi": "Ở các nước khác rẻ hơn nhiều. Ví dụ ở Mexico, đi nha sĩ hay niềng răng vừa rẻ vừa dễ. Có lẽ bạn chẳng cần bảo hiểm vì giá thường không cao."
+        },
+        {
+          "t": 215.5,
+          "en": "But of course, some procedures are more expensive than others, and it could be a lot of money if you need a lot of work done on your mouth. But overall, dental care is much more expensive in the US.",
+          "vi": "Tất nhiên một số thủ thuật đắt hơn, và có thể tốn nhiều tiền nếu cần chữa nhiều. Nhưng nhìn chung chăm sóc răng ở Mỹ đắt hơn nhiều."
+        },
+        {
+          "t": 233.0,
+          "en": "All right, that's all for today. Leave a comment and tell me if you go to the dentist regularly, and remember to subscribe to the channel, click on the bell and follow us on Instagram for more English tips and lessons. I'll see you next time.",
+          "vi": "Hôm nay vậy thôi. Hãy bình luận cho tôi biết bạn có đi nha sĩ đều đặn không, và nhớ đăng ký kênh, bấm chuông, theo dõi trên Instagram. Hẹn gặp lại."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Chi tiết",
+          "q": "How long did he have braces?",
+          "options": [
+            "For six months",
+            "From age 18 to 21",
+            "From age 21 to 23",
+            "From age 12 to 14"
+          ],
+          "answer": 2,
+          "explain": "\"I got braces when I was 21, and I had them until I was 23.\"",
+          "clue": [
+            0
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "Why did he hate having braces?",
+          "options": [
+            "They hurt every day.",
+            "They were too expensive.",
+            "His friends laughed at him.",
+            "They looked horrible and made it hard to clean his teeth."
+          ],
+          "answer": 3,
+          "explain": "\"They looked horrible, and they made it really hard to clean my teeth.\"",
+          "clue": [
+            1
+          ]
+        },
+        {
+          "type": "Chi tiết",
+          "q": "In the US, what covers most of the cost of the dentist?",
+          "options": [
+            "The dentist",
+            "The government",
+            "Your school",
+            "Dental insurance"
+          ],
+          "answer": 3,
+          "explain": "\"Many people have dental insurance, which covers most of the cost.\"",
+          "clue": [
+            2
+          ]
+        },
+        {
+          "type": "Ý chính",
+          "q": "How does dental care in Mexico compare to the US?",
+          "options": [
+            "It is cheaper and easier in Mexico.",
+            "You can't get braces in Mexico.",
+            "It is the same.",
+            "It is more expensive in Mexico."
+          ],
+          "answer": 0,
+          "explain": "\"In Mexico it's cheap and easy to see a dentist or get braces… Overall, dental care is much more expensive in the US.\"",
+          "clue": [
+            3,
+            4
+          ]
+        }
+      ],
+      "id": 3
+    }
+  ],
+  "shuffled": true,
+  "level": "A",
+  "levelStats": {
+    "wpm": 149,
+    "rarePct": 11.8,
+    "avgSent": 13.2
+  }
+}
